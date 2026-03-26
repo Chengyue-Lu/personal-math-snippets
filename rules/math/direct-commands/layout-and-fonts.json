@@ -1,0 +1,211 @@
+{
+  "rules": [
+    {
+      "id": "math-cmd-mathbb",
+      "description": "直转: \\mathbb",
+      "trigger": { "type": "literal", "value": "mathbb" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\mathbb" }
+    },
+    {
+      "id": "math-cmd-mathbf",
+      "description": "直转: \\mathbf",
+      "trigger": { "type": "literal", "value": "mathbf" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\mathbf" }
+    },
+    {
+      "id": "math-cmd-mathcal",
+      "description": "直转: \\mathcal",
+      "trigger": { "type": "literal", "value": "mathcal" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\mathcal" }
+    },
+    {
+      "id": "math-cmd-mathfrak",
+      "description": "直转: \\mathfrak",
+      "trigger": { "type": "literal", "value": "mathfrak" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\mathfrak" }
+    },
+    {
+      "id": "math-cmd-mathrm",
+      "description": "直转: \\mathrm",
+      "trigger": { "type": "literal", "value": "mathrm" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\mathrm" }
+    },
+    {
+      "id": "math-cmd-mathsf",
+      "description": "直转: \\mathsf",
+      "trigger": { "type": "literal", "value": "mathsf" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\mathsf" }
+    },
+    {
+      "id": "math-cmd-boldsymbol",
+      "description": "直转: \\boldsymbol",
+      "trigger": { "type": "literal", "value": "boldsymbol" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\boldsymbol" }
+    },
+    {
+      "id": "math-cmd-operatorname",
+      "description": "直转: \\operatorname",
+      "trigger": { "type": "literal", "value": "operatorname" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\operatorname" }
+    },
+    {
+      "id": "math-cmd-text",
+      "description": "直转: \\text",
+      "trigger": { "type": "literal", "value": "text" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\text" }
+    },
+    {
+      "id": "math-cmd-textbf",
+      "description": "直转: \\textbf",
+      "trigger": { "type": "literal", "value": "textbf" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\textbf" }
+    },
+    {
+      "id": "math-cmd-textrm",
+      "description": "直转: \\textrm",
+      "trigger": { "type": "literal", "value": "textrm" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\textrm" }
+    },
+    {
+      "id": "math-cmd-boxed",
+      "description": "直转: \\boxed",
+      "trigger": { "type": "literal", "value": "boxed" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\boxed" }
+    },
+    {
+      "id": "math-cmd-binom",
+      "description": "直转: \\binom",
+      "trigger": { "type": "literal", "value": "binom" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\binom" }
+    },
+    {
+      "id": "math-cmd-left",
+      "description": "直转: \\left",
+      "trigger": { "type": "literal", "value": "left" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\left" }
+    },
+    {
+      "id": "math-cmd-right",
+      "description": "直转: \\right",
+      "trigger": { "type": "literal", "value": "right" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\right" }
+    },
+    {
+      "id": "math-cmd-middle",
+      "description": "直转: \\middle",
+      "trigger": { "type": "literal", "value": "middle" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\middle" }
+    },
+    {
+      "id": "math-cmd-big",
+      "description": "直转: \\big",
+      "trigger": { "type": "literal", "value": "big" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\big" }
+    },
+    {
+      "id": "math-cmd-bigl",
+      "description": "直转: \\bigl",
+      "trigger": { "type": "literal", "value": "bigl" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\bigl" }
+    },
+    {
+      "id": "math-cmd-bigr",
+      "description": "直转: \\bigr",
+      "trigger": { "type": "literal", "value": "bigr" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\bigr" }
+    },
+    {
+      "id": "math-cmd-langle",
+      "description": "直转: \\langle",
+      "trigger": { "type": "literal", "value": "langle" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\langle" }
+    },
+    {
+      "id": "math-cmd-rangle",
+      "description": "直转: \\rangle",
+      "trigger": { "type": "literal", "value": "rangle" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\rangle" }
+    },
+    {
+      "id": "math-cmd-overline",
+      "description": "直转: \\overline",
+      "trigger": { "type": "literal", "value": "overline" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\overline" }
+    },
+    {
+      "id": "math-cmd-substack",
+      "description": "直转: \\substack",
+      "trigger": { "type": "literal", "value": "substack" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\substack" }
+    }
+  ]
+}

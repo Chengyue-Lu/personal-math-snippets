@@ -1,0 +1,100 @@
+{
+  "rules": [
+    {
+      "id": "math-geqslant",
+      "description": "大于等于",
+      "trigger": {
+        "type": "literal",
+        "value": ">="
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 225,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\geqslant"
+      }
+    },
+    {
+      "id": "math-leqslant",
+      "description": "小于等于",
+      "trigger": {
+        "type": "literal",
+        "value": "<="
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 225,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\leqslant"
+      }
+    },
+    {
+      "id": "math-neq",
+      "description": "不等于",
+      "trigger": {
+        "type": "literal",
+        "value": "!="
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 220,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\neq"
+      }
+    },
+    {
+      "id": "math-sim",
+      "description": "相似",
+      "trigger": {
+        "type": "literal",
+        "value": "sim"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 180,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\sim"
+      }
+    },
+    {
+      "id": "math-approx",
+      "description": "约等于",
+      "trigger": {
+        "type": "literal",
+        "value": "approx"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 180,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\approx"
+      }
+    },
+    {
+      "id": "math-bot",
+      "description": "垂直",
+      "trigger": {
+        "type": "literal",
+        "value": "bot"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 180,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\bot"
+      }
+    }
+  ]
+}

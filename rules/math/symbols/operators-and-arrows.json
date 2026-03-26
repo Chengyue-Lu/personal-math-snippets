@@ -1,0 +1,116 @@
+{
+  "rules": [
+    {
+      "id": "math-to",
+      "description": "to",
+      "trigger": {
+        "type": "literal",
+        "value": "->"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 210,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\to"
+      }
+    },
+    {
+      "id": "math-implies",
+      "description": "implies",
+      "trigger": {
+        "type": "literal",
+        "value": "=>"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 210,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\implies"
+      }
+    },
+    {
+      "id": "math-mapsto",
+      "description": "mapsto",
+      "trigger": {
+        "type": "literal",
+        "value": "!>"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 210,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\mapsto"
+      }
+    },
+    {
+      "id": "math-forall",
+      "description": "forall",
+      "trigger": {
+        "type": "literal",
+        "value": "AA"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 200,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\forall"
+      }
+    },
+    {
+      "id": "math-exists",
+      "description": "exists",
+      "trigger": {
+        "type": "literal",
+        "value": "EE"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 200,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\exists"
+      }
+    },
+    {
+      "id": "math-in",
+      "description": "in",
+      "trigger": {
+        "type": "literal",
+        "value": "inn"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 190,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\in"
+      }
+    },
+    {
+      "id": "math-subseteq",
+      "description": "subseteq",
+      "trigger": {
+        "type": "literal",
+        "value": "sse"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 190,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\subseteq"
+      }
+    }
+  ]
+}

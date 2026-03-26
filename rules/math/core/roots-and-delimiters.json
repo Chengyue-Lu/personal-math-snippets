@@ -1,0 +1,62 @@
+{
+  "rules": [
+    {
+      "id": "math-sqrt",
+      "description": "平方根",
+      "trigger": {
+        "type": "literal",
+        "value": "sq"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 210,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\sqrt{$1}$0"
+      }
+    },
+    {
+      "id": "math-sqrt-nth",
+      "description": "n 次方根",
+      "trigger": {
+        "type": "regex",
+        "pattern": "sq([2-9])"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 215,
+      "expansion": {
+        "type": "template",
+        "body": "\\sqrt[{{match:1}}]{$1}$0"
+      }
+    },
+    {
+      "id": "math-abs",
+      "description": "绝对值",
+      "trigger": {
+        "type": "literal",
+        "value": "abs"
+      },
+      "context": "math",
+      "priority": 200,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\left| $1 \\right|$0"
+      }
+    },
+    {
+      "id": "math-norm",
+      "description": "范数",
+      "trigger": {
+        "type": "literal",
+        "value": "norm"
+      },
+      "context": "math",
+      "priority": 200,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\| $1 \\|$0"
+      }
+    }
+  ]
+}

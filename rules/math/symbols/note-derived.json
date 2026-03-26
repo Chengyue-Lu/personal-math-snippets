@@ -1,0 +1,84 @@
+{
+  "rules": [
+    {
+      "id": "math-nabla",
+      "description": "梯度符号",
+      "trigger": {
+        "type": "literal",
+        "value": "nabla"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 175,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\nabla"
+      }
+    },
+    {
+      "id": "math-otimes",
+      "description": "张量积",
+      "trigger": {
+        "type": "literal",
+        "value": "otimes"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 175,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\otimes"
+      }
+    },
+    {
+      "id": "math-oplus",
+      "description": "直和",
+      "trigger": {
+        "type": "literal",
+        "value": "oplus"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 175,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\oplus"
+      }
+    },
+    {
+      "id": "math-perp",
+      "description": "正交",
+      "trigger": {
+        "type": "literal",
+        "value": "perp"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 175,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\perp"
+      }
+    },
+    {
+      "id": "math-iff",
+      "description": "等价双向蕴含",
+      "trigger": {
+        "type": "literal",
+        "value": "iff"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 175,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\Longleftrightarrow"
+      }
+    }
+  ]
+}

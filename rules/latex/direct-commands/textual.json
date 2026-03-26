@@ -1,0 +1,264 @@
+{
+  "rules": [
+    {
+      "id": "latex-cmd-section",
+      "description": "直转: \\section",
+      "trigger": { "type": "literal", "value": "section" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\section" }
+    },
+    {
+      "id": "latex-cmd-subsection",
+      "description": "直转: \\subsection",
+      "trigger": { "type": "literal", "value": "subsection" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\subsection" }
+    },
+    {
+      "id": "latex-cmd-subsubsection",
+      "description": "直转: \\subsubsection",
+      "trigger": { "type": "literal", "value": "subsubsection" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\subsubsection" }
+    },
+    {
+      "id": "latex-cmd-paragraph",
+      "description": "直转: \\paragraph",
+      "trigger": { "type": "literal", "value": "paragraph" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\paragraph" }
+    },
+    {
+      "id": "latex-cmd-begin",
+      "description": "直转: \\begin",
+      "trigger": { "type": "literal", "value": "begin" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\begin" }
+    },
+    {
+      "id": "latex-cmd-end",
+      "description": "直转: \\end",
+      "trigger": { "type": "literal", "value": "end" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\end" }
+    },
+    {
+      "id": "latex-cmd-includegraphics",
+      "description": "直转: \\includegraphics",
+      "trigger": { "type": "literal", "value": "includegraphics" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\includegraphics" }
+    },
+    {
+      "id": "latex-cmd-caption",
+      "description": "直转: \\caption",
+      "trigger": { "type": "literal", "value": "caption" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\caption" }
+    },
+    {
+      "id": "latex-cmd-label",
+      "description": "直转: \\label",
+      "trigger": { "type": "literal", "value": "label" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\label" }
+    },
+    {
+      "id": "latex-cmd-ref",
+      "description": "直转: \\ref",
+      "trigger": { "type": "literal", "value": "ref" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\ref" }
+    },
+    {
+      "id": "latex-cmd-usepackage",
+      "description": "直转: \\usepackage",
+      "trigger": { "type": "literal", "value": "usepackage" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\usepackage" }
+    },
+    {
+      "id": "latex-cmd-documentclass",
+      "description": "直转: \\documentclass",
+      "trigger": { "type": "literal", "value": "documentclass" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\documentclass" }
+    },
+    {
+      "id": "latex-cmd-maketitle",
+      "description": "直转: \\maketitle",
+      "trigger": { "type": "literal", "value": "maketitle" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\maketitle" }
+    },
+    {
+      "id": "latex-cmd-tableofcontents",
+      "description": "直转: \\tableofcontents",
+      "trigger": { "type": "literal", "value": "tableofcontents" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\tableofcontents" }
+    },
+    {
+      "id": "latex-cmd-newpage",
+      "description": "直转: \\newpage",
+      "trigger": { "type": "literal", "value": "newpage" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\newpage" }
+    },
+    {
+      "id": "latex-cmd-centering",
+      "description": "直转: \\centering",
+      "trigger": { "type": "literal", "value": "centering" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\centering" }
+    },
+    {
+      "id": "latex-cmd-vspace",
+      "description": "直转: \\vspace",
+      "trigger": { "type": "literal", "value": "vspace" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\vspace" }
+    },
+    {
+      "id": "latex-cmd-hline",
+      "description": "直转: \\hline",
+      "trigger": { "type": "literal", "value": "hline" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\hline" }
+    },
+    {
+      "id": "latex-cmd-setcounter",
+      "description": "直转: \\setcounter",
+      "trigger": { "type": "literal", "value": "setcounter" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\setcounter" }
+    },
+    {
+      "id": "latex-cmd-author",
+      "description": "直转: \\author",
+      "trigger": { "type": "literal", "value": "author" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\author" }
+    },
+    {
+      "id": "latex-cmd-title",
+      "description": "直转: \\title",
+      "trigger": { "type": "literal", "value": "title" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\title" }
+    },
+    {
+      "id": "latex-cmd-date",
+      "description": "直转: \\date",
+      "trigger": { "type": "literal", "value": "date" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\date" }
+    },
+    {
+      "id": "latex-cmd-institute",
+      "description": "直转: \\institute",
+      "trigger": { "type": "literal", "value": "institute" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\institute" }
+    },
+    {
+      "id": "latex-cmd-zhtoday",
+      "description": "直转: \\zhtoday",
+      "trigger": { "type": "literal", "value": "zhtoday" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\zhtoday" }
+    },
+    {
+      "id": "latex-cmd-tcblower",
+      "description": "直转: \\tcblower",
+      "trigger": { "type": "literal", "value": "tcblower" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\tcblower" }
+    },
+    {
+      "id": "latex-cmd-usection",
+      "description": "直转: \\usection",
+      "trigger": { "type": "literal", "value": "usection" },
+      "context": "text",
+      "languages": ["latex"],
+      "inWord": true,
+      "priority": 35,
+      "expansion": { "type": "snippet", "body": "\\usection" }
+    }
+  ]
+}

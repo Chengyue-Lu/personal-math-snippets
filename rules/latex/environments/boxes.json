@@ -1,0 +1,21 @@
+{
+  "rules": [
+    {
+      "id": "latex-tcolorbox",
+      "description": "tcolorbox 环境",
+      "trigger": {
+        "type": "literal",
+        "value": "tcbox"
+      },
+      "context": "text",
+      "languages": [
+        "latex"
+      ],
+      "priority": 190,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\begin{tcolorbox}[colback=${1:white}!5!white,colframe=${2:black}!75!black,title=${3:Title}]\n\t$0\n\\end{tcolorbox}"
+      }
+    }
+  ]
+}

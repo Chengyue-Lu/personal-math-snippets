@@ -1,0 +1,99 @@
+{
+  "rules": [
+    {
+      "id": "math-cdot",
+      "description": "乘点",
+      "trigger": {
+        "type": "literal",
+        "value": "cdot"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 182,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\cdot"
+      }
+    },
+    {
+      "id": "math-cdots",
+      "description": "横向中点省略号",
+      "trigger": {
+        "type": "literal",
+        "value": "cdots"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 181,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\cdots"
+      }
+    },
+    {
+      "id": "math-ldots",
+      "description": "低位省略号",
+      "trigger": {
+        "type": "literal",
+        "value": "ldots"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 181,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\ldots"
+      }
+    },
+    {
+      "id": "math-vdots",
+      "description": "竖向省略号",
+      "trigger": {
+        "type": "literal",
+        "value": "vdots"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 181,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\vdots"
+      }
+    },
+    {
+      "id": "math-ddots",
+      "description": "对角省略号",
+      "trigger": {
+        "type": "literal",
+        "value": "ddots"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 181,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\ddots"
+      }
+    },
+    {
+      "id": "math-three-dots",
+      "description": "三个点自动展开为 cdots",
+      "trigger": {
+        "type": "literal",
+        "value": "..."
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 183,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\cdots"
+      }
+    }
+  ]
+}

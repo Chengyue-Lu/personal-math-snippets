@@ -1,0 +1,97 @@
+{
+  "rules": [
+    {
+      "id": "math-bmatrix-basic",
+      "description": "bmatrix 环境",
+      "trigger": {
+        "type": "literal",
+        "value": "bmat"
+      },
+      "context": "math",
+      "priority": 160,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\begin{bmatrix}\n\t$1\n\\end{bmatrix}$0"
+      }
+    },
+    {
+      "id": "math-dynamic-matrix",
+      "description": "动态矩阵规模",
+      "trigger": {
+        "type": "regex",
+        "pattern": "(b|p|v)mat([1-9])"
+      },
+      "context": "math",
+      "priority": 240,
+      "expansion": {
+        "type": "matrix-dynamic",
+        "environmentMap": {
+          "b": "bmatrix",
+          "p": "pmatrix",
+          "v": "vmatrix",
+          "default": "bmatrix"
+        },
+        "rowsFromGroup": 2,
+        "tabstopStart": 1,
+        "order": "row"
+      }
+    },
+    {
+      "id": "math-dynamic-rect-matrix",
+      "description": "动态矩形矩阵规模",
+      "trigger": {
+        "type": "regex",
+        "pattern": "(b|p|v)mat([1-9])x([1-9])"
+      },
+      "context": "math",
+      "priority": 245,
+      "expansion": {
+        "type": "matrix-dynamic",
+        "environmentMap": {
+          "b": "bmatrix",
+          "p": "pmatrix",
+          "v": "vmatrix",
+          "default": "bmatrix"
+        },
+        "rowsFromGroup": 2,
+        "colsFromGroup": 3,
+        "tabstopStart": 1,
+        "order": "row"
+      }
+    },
+    {
+      "id": "math-dynamic-column-vector",
+      "description": "动态列向量",
+      "trigger": {
+        "type": "regex",
+        "pattern": "vec([1-9])"
+      },
+      "context": "math",
+      "priority": 235,
+      "expansion": {
+        "type": "vector-dynamic",
+        "orientation": "column",
+        "sizeFromGroup": 1,
+        "environment": "bmatrix",
+        "tabstopStart": 1
+      }
+    },
+    {
+      "id": "math-dynamic-row-vector",
+      "description": "动态行向量",
+      "trigger": {
+        "type": "regex",
+        "pattern": "vecr([1-9])"
+      },
+      "context": "math",
+      "priority": 235,
+      "expansion": {
+        "type": "vector-dynamic",
+        "orientation": "row",
+        "sizeFromGroup": 1,
+        "environment": "bmatrix",
+        "tabstopStart": 1
+      }
+    }
+  ]
+}

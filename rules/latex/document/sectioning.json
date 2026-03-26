@@ -1,0 +1,55 @@
+{
+  "rules": [
+    {
+      "id": "latex-section",
+      "description": "section 命令",
+      "trigger": {
+        "type": "literal",
+        "value": "sec"
+      },
+      "context": "text",
+      "languages": [
+        "latex"
+      ],
+      "priority": 220,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\section{$1}\n$0"
+      }
+    },
+    {
+      "id": "latex-subsection",
+      "description": "subsection 命令",
+      "trigger": {
+        "type": "literal",
+        "value": "subsec"
+      },
+      "context": "text",
+      "languages": [
+        "latex"
+      ],
+      "priority": 210,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\subsection{$1}\n$0"
+      }
+    },
+    {
+      "id": "latex-paragraph",
+      "description": "paragraph 命令",
+      "trigger": {
+        "type": "literal",
+        "value": "para"
+      },
+      "context": "text",
+      "languages": [
+        "latex"
+      ],
+      "priority": 200,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\paragraph{$1} $0"
+      }
+    }
+  ]
+}

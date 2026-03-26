@@ -1,0 +1,89 @@
+{
+  "rules": [
+    {
+      "id": "latex-textbf",
+      "description": "粗体文本",
+      "trigger": {
+        "type": "literal",
+        "value": "tbf"
+      },
+      "context": "text",
+      "languages": [
+        "latex"
+      ],
+      "priority": 180,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\textbf{$1}$0"
+      }
+    },
+    {
+      "id": "latex-mathrm",
+      "description": "mathrm",
+      "trigger": {
+        "type": "literal",
+        "value": "rm"
+      },
+      "context": "text",
+      "languages": [
+        "latex"
+      ],
+      "priority": 160,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\mathrm{$1}$0"
+      }
+    },
+    {
+      "id": "latex-boldsymbol",
+      "description": "boldsymbol",
+      "trigger": {
+        "type": "literal",
+        "value": "bos"
+      },
+      "context": "text",
+      "languages": [
+        "latex"
+      ],
+      "priority": 160,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\boldsymbol{$1}$0"
+      }
+    },
+    {
+      "id": "latex-quad",
+      "description": "quad 间距",
+      "trigger": {
+        "type": "literal",
+        "value": "quad"
+      },
+      "context": "text",
+      "languages": [
+        "latex"
+      ],
+      "priority": 150,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\quad $0"
+      }
+    },
+    {
+      "id": "latex-qquad",
+      "description": "qquad 间距",
+      "trigger": {
+        "type": "literal",
+        "value": "qquad"
+      },
+      "context": "text",
+      "languages": [
+        "latex"
+      ],
+      "priority": 150,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\qquad $0"
+      }
+    }
+  ]
+}

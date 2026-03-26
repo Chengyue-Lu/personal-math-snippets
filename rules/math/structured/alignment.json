@@ -1,0 +1,32 @@
+{
+  "rules": [
+    {
+      "id": "math-aligned",
+      "description": "aligned 环境",
+      "trigger": {
+        "type": "literal",
+        "value": "ali"
+      },
+      "context": "math",
+      "priority": 180,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\begin{aligned}\n\t$1\n\\end{aligned}$0"
+      }
+    },
+    {
+      "id": "math-cases",
+      "description": "cases 环境",
+      "trigger": {
+        "type": "literal",
+        "value": "case"
+      },
+      "context": "math",
+      "priority": 170,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\begin{cases}\n\t$1 & $2 \\\\\n\t$3 & $4\n\\end{cases}$0"
+      }
+    }
+  ]
+}

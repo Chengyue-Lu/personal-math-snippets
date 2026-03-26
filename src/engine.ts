@@ -2,6 +2,8 @@ import * as vscode from 'vscode';
 import { isMathContext } from './context';
 import {
   CompletionCommandArgs,
+  DynamicMatrixExpansionDefinition,
+  DynamicVectorExpansionDefinition,
   MatrixExpansionDefinition,
   MatchResult,
   RuleDefinition,
@@ -175,10 +177,6 @@ function matchRegexRule(
   context: RuleExecutionContext,
   allowPrefix: boolean
 ): MatchResult {
-  if (allowPrefix) {
-    return { matched: false };
-  }
-
   const trigger = rule.trigger as RegExp;
   const source = trigger.source.endsWith('$')
     ? trigger.source
@@ -200,6 +198,7 @@ function matchRegexRule(
     matchedText,
     replaceRange: new vscode.Range(start, context.position),
     groups: [...match],
+    completionPrefix: allowPrefix ? matchedText : undefined,
   };
 }
 
@@ -223,7 +222,7 @@ function respectsBoundary(
     return /\W/.test(prev);
   }
 
-  return /\s|\(|\[|\{|\+|\-|\*|\/|=|,|;|:/.test(prev);
+  return !/[A-Za-z0-9_]/.test(prev);
 }
 
 function longestSuffixPrefix(text: string, target: string): string | undefined {
@@ -249,6 +248,10 @@ export function renderRuleExpansion(
       return renderTemplate(rule.expansion, match, context);
     case 'matrix':
       return renderMatrix(rule.expansion);
+    case 'matrix-dynamic':
+      return renderDynamicMatrix(rule.expansion, match);
+    case 'vector-dynamic':
+      return renderDynamicVector(rule.expansion, match);
     default:
       return '';
   }
@@ -268,6 +271,14 @@ function renderTemplate(
         return match.groups?.[groupIndex] ?? '';
       }
       return match.matchedText ?? '';
+    }
+
+    if (normalizedKind === 'bracedmatch') {
+      if (groupIndex !== undefined) {
+        const value = match.groups?.[groupIndex] ?? '';
+        return `{${value}}`;
+      }
+      return `{${match.matchedText ?? ''}}`;
     }
 
     if (normalizedKind === 'lang') {
@@ -296,4 +307,42 @@ function renderMatrix(expansion: MatrixExpansionDefinition): string {
     ...rows,
     `\\end{${expansion.environment}}$0`,
   ].join('\n');
+}
+
+function renderDynamicMatrix(
+  expansion: DynamicMatrixExpansionDefinition,
+  match: MatchResult
+): string {
+  const envKey = match.groups?.[1] ?? '';
+  const environment = expansion.environmentMap[envKey] ?? expansion.environmentMap.default;
+  const rows = Number(match.groups?.[expansion.rowsFromGroup] ?? 0);
+  const cols = expansion.colsFromGroup
+    ? Number(match.groups?.[expansion.colsFromGroup] ?? 0)
+    : rows;
+
+  return renderMatrix({
+    type: 'matrix',
+    environment,
+    rows,
+    cols,
+    tabstopStart: expansion.tabstopStart,
+    order: expansion.order,
+  });
+}
+
+function renderDynamicVector(
+  expansion: DynamicVectorExpansionDefinition,
+  match: MatchResult
+): string {
+  const size = Number(match.groups?.[expansion.sizeFromGroup] ?? 0);
+  const environment = expansion.environment ?? 'bmatrix';
+
+  return renderMatrix({
+    type: 'matrix',
+    environment,
+    rows: expansion.orientation === 'column' ? size : 1,
+    cols: expansion.orientation === 'row' ? size : 1,
+    tabstopStart: expansion.tabstopStart,
+    order: 'row',
+  });
 }

@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "id": "math-real",
+      "description": "RR 展开为实数域",
+      "trigger": {
+        "type": "literal",
+        "value": "RR"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 300,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\mathbb{R}"
+      }
+    }
+  ]
+}

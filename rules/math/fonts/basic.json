@@ -1,0 +1,130 @@
+{
+  "rules": [
+    {
+      "id": "math-font-bb",
+      "description": "mathbb 字体",
+      "trigger": {
+        "type": "literal",
+        "value": "bb"
+      },
+      "context": "math",
+      "priority": 190,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\mathbb{$1}$0"
+      }
+    },
+    {
+      "id": "math-font-bf",
+      "description": "mathbf 字体",
+      "trigger": {
+        "type": "literal",
+        "value": "bf"
+      },
+      "context": "math",
+      "priority": 190,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\mathbf{$1}$0"
+      }
+    },
+    {
+      "id": "math-font-cal",
+      "description": "mathcal 字体",
+      "trigger": {
+        "type": "literal",
+        "value": "cal"
+      },
+      "context": "math",
+      "priority": 190,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\mathcal{$1}$0"
+      }
+    },
+    {
+      "id": "math-font-frak",
+      "description": "mathfrak 字体",
+      "trigger": {
+        "type": "literal",
+        "value": "frak"
+      },
+      "context": "math",
+      "priority": 190,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\mathfrak{$1}$0"
+      }
+    },
+    {
+      "id": "math-font-rm",
+      "description": "mathrm 字体",
+      "trigger": {
+        "type": "literal",
+        "value": "mrm"
+      },
+      "context": "math",
+      "priority": 185,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\mathrm{$1}$0"
+      }
+    },
+    {
+      "id": "math-font-sf",
+      "description": "mathsf 字体",
+      "trigger": {
+        "type": "literal",
+        "value": "sf"
+      },
+      "context": "math",
+      "priority": 185,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\mathsf{$1}$0"
+      }
+    },
+    {
+      "id": "math-font-tt",
+      "description": "mathtt 字体",
+      "trigger": {
+        "type": "literal",
+        "value": "tt"
+      },
+      "context": "math",
+      "priority": 185,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\mathtt{$1}$0"
+      }
+    },
+    {
+      "id": "math-font-bm",
+      "description": "boldsymbol 字体",
+      "trigger": {
+        "type": "literal",
+        "value": "bm"
+      },
+      "context": "math",
+      "priority": 185,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\boldsymbol{$1}$0"
+      }
+    },
+    {
+      "id": "math-font-opn",
+      "description": "operatorname",
+      "trigger": {
+        "type": "literal",
+        "value": "opn"
+      },
+      "context": "math",
+      "priority": 185,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\operatorname{$1}$0"
+      }
+    }
+  ]
+}

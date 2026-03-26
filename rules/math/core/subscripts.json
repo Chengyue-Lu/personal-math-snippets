@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "id": "math-subscript-generic",
+      "description": "通用下标",
+      "trigger": {
+        "type": "literal",
+        "value": "sb"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 190,
+      "expansion": {
+        "type": "snippet",
+        "body": "_{${1:2}}$0"
+      }
+    }
+  ]
+}

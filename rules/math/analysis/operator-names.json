@@ -1,0 +1,269 @@
+{
+  "rules": [
+    {
+      "id": "math-op-arccos",
+      "description": "arccos",
+      "trigger": { "type": "literal", "value": "arccos" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 165,
+      "expansion": { "type": "snippet", "body": "\\arccos" }
+    },
+    {
+      "id": "math-op-arcsin",
+      "description": "arcsin",
+      "trigger": { "type": "literal", "value": "arcsin" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 165,
+      "expansion": { "type": "snippet", "body": "\\arcsin" }
+    },
+    {
+      "id": "math-op-arctan",
+      "description": "arctan",
+      "trigger": { "type": "literal", "value": "arctan" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 165,
+      "expansion": { "type": "snippet", "body": "\\arctan" }
+    },
+    {
+      "id": "math-op-cos",
+      "description": "cos",
+      "trigger": { "type": "literal", "value": "cos" },
+      "context": "math",
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\cos" }
+    },
+    {
+      "id": "math-op-cosh",
+      "description": "cosh",
+      "trigger": { "type": "literal", "value": "cosh" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 161,
+      "expansion": { "type": "snippet", "body": "\\cosh" }
+    },
+    {
+      "id": "math-op-cot",
+      "description": "cot",
+      "trigger": { "type": "literal", "value": "cot" },
+      "context": "math",
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\cot" }
+    },
+    {
+      "id": "math-op-coth",
+      "description": "coth",
+      "trigger": { "type": "literal", "value": "coth" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 161,
+      "expansion": { "type": "snippet", "body": "\\coth" }
+    },
+    {
+      "id": "math-op-csc",
+      "description": "csc",
+      "trigger": { "type": "literal", "value": "csc" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\csc" }
+    },
+    {
+      "id": "math-op-deg",
+      "description": "deg",
+      "trigger": { "type": "literal", "value": "deg" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\deg" }
+    },
+    {
+      "id": "math-op-det",
+      "description": "det",
+      "trigger": { "type": "literal", "value": "det" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\det" }
+    },
+    {
+      "id": "math-op-dim",
+      "description": "dim",
+      "trigger": { "type": "literal", "value": "dim" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\dim" }
+    },
+    {
+      "id": "math-op-exp",
+      "description": "exp",
+      "trigger": { "type": "literal", "value": "exp" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\exp" }
+    },
+    {
+      "id": "math-op-inf",
+      "description": "inf",
+      "trigger": { "type": "literal", "value": "inf" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\inf" }
+    },
+    {
+      "id": "math-op-ker",
+      "description": "ker",
+      "trigger": { "type": "literal", "value": "ker" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\ker" }
+    },
+    {
+      "id": "math-op-lg",
+      "description": "lg",
+      "trigger": { "type": "literal", "value": "lg" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\lg" }
+    },
+    {
+      "id": "math-op-lim",
+      "description": "lim",
+      "trigger": { "type": "literal", "value": "lim" },
+      "context": "math",
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\lim" }
+    },
+    {
+      "id": "math-op-liminf",
+      "description": "liminf",
+      "trigger": { "type": "literal", "value": "liminf" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 162,
+      "expansion": { "type": "snippet", "body": "\\liminf" }
+    },
+    {
+      "id": "math-op-limsup",
+      "description": "limsup",
+      "trigger": { "type": "literal", "value": "limsup" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 162,
+      "expansion": { "type": "snippet", "body": "\\limsup" }
+    },
+    {
+      "id": "math-op-ln",
+      "description": "ln",
+      "trigger": { "type": "literal", "value": "ln" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\ln" }
+    },
+    {
+      "id": "math-op-log",
+      "description": "log",
+      "trigger": { "type": "literal", "value": "log" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\log" }
+    },
+    {
+      "id": "math-op-max",
+      "description": "max",
+      "trigger": { "type": "literal", "value": "max" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\max" }
+    },
+    {
+      "id": "math-op-min",
+      "description": "min",
+      "trigger": { "type": "literal", "value": "min" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\min" }
+    },
+    {
+      "id": "math-op-sec",
+      "description": "sec",
+      "trigger": { "type": "literal", "value": "sec" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\sec" }
+    },
+    {
+      "id": "math-op-sin",
+      "description": "sin",
+      "trigger": { "type": "literal", "value": "sin" },
+      "context": "math",
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\sin" }
+    },
+    {
+      "id": "math-op-sinh",
+      "description": "sinh",
+      "trigger": { "type": "literal", "value": "sinh" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 161,
+      "expansion": { "type": "snippet", "body": "\\sinh" }
+    },
+    {
+      "id": "math-op-tan",
+      "description": "tan",
+      "trigger": { "type": "literal", "value": "tan" },
+      "context": "math",
+      "inWord": true,
+      "priority": 160,
+      "expansion": { "type": "snippet", "body": "\\tan" }
+    },
+    {
+      "id": "math-op-tanh",
+      "description": "tanh",
+      "trigger": { "type": "literal", "value": "tanh" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 161,
+      "expansion": { "type": "snippet", "body": "\\tanh" }
+    }
+  ]
+}

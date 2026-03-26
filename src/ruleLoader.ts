@@ -117,7 +117,21 @@ function validateExpansion(
     return;
   }
 
-  if (expansion.rows <= 0 || expansion.cols <= 0) {
-    throw new Error(`Invalid matrix size in ${filePath} for rule ${ruleId}`);
+  if (expansion.type === 'matrix') {
+    if (expansion.rows <= 0 || expansion.cols <= 0) {
+      throw new Error(`Invalid matrix size in ${filePath} for rule ${ruleId}`);
+    }
+    return;
+  }
+
+  if (expansion.type === 'matrix-dynamic') {
+    if (expansion.rowsFromGroup <= 0) {
+      throw new Error(`Invalid dynamic matrix group in ${filePath} for rule ${ruleId}`);
+    }
+    return;
+  }
+
+  if (expansion.sizeFromGroup <= 0) {
+    throw new Error(`Invalid dynamic vector group in ${filePath} for rule ${ruleId}`);
   }
 }

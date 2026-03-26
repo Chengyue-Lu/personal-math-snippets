@@ -1,0 +1,55 @@
+{
+  "rules": [
+    {
+      "id": "latex-itemize",
+      "description": "itemize 环境",
+      "trigger": {
+        "type": "literal",
+        "value": "item"
+      },
+      "context": "text",
+      "languages": [
+        "latex"
+      ],
+      "priority": 220,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\begin{itemize}\n\t\\item $1\n\\end{itemize}$0"
+      }
+    },
+    {
+      "id": "latex-enumerate",
+      "description": "enumerate 环境",
+      "trigger": {
+        "type": "literal",
+        "value": "enum"
+      },
+      "context": "text",
+      "languages": [
+        "latex"
+      ],
+      "priority": 220,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\begin{enumerate}\n\t\\item $1\n\\end{enumerate}$0"
+      }
+    },
+    {
+      "id": "latex-begin-end",
+      "description": "通用 begin/end 环境",
+      "trigger": {
+        "type": "literal",
+        "value": "beg"
+      },
+      "context": "text",
+      "languages": [
+        "latex"
+      ],
+      "priority": 180,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\begin{$1}\n\t$2\n\\end{$1}$0"
+      }
+    }
+  ]
+}

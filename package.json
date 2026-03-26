@@ -12,8 +12,7 @@
   ],
   "activationEvents": [
     "onLanguage:markdown",
-    "onLanguage:latex",
-    "onCommand:personalMathSnippets.reloadRules"
+    "onLanguage:latex"
   ],
   "main": "./out/extension.js",
   "contributes": {
@@ -26,9 +25,12 @@
   },
   "scripts": {
     "compile": "tsc -p ./",
-    "watch": "tsc -watch -p ./"
+    "watch": "tsc -watch -p ./",
+    "prepackage": "npm run compile",
+    "package": "vsce package --no-dependencies"
   },
   "devDependencies": {
+    "@vscode/vsce": "^3.6.2",
     "@types/node": "^24.0.0",
     "@types/vscode": "^1.95.0",
     "typescript": "^5.8.3"

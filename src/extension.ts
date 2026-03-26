@@ -12,9 +12,22 @@ import { loadRulesFromExtension } from './ruleLoader';
 import { CompletionCommandArgs } from './types';
 
 const COMMAND_EXPAND_COMPLETION = 'personalMathSnippets.expandCompletion';
+const COMPLETION_TRIGGER_CHARACTERS = [
+  ...'abcdefghijklmnopqrstuvwxyz',
+  ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ',
+  ...'0123456789',
+  '@',
+  '_',
+  '-',
+  '>',
+  '=',
+  '!',
+  '/',
+];
 
 export function activate(context: vscode.ExtensionContext): void {
   let rules = loadAndSortRules(context.extensionPath);
+  let suggestRefreshHandle: NodeJS.Timeout | undefined;
   const selector: vscode.DocumentSelector = [
     { language: 'markdown', scheme: 'file' },
     { language: 'markdown', scheme: 'untitled' },
@@ -74,6 +87,13 @@ export function activate(context: vscode.ExtensionContext): void {
         const prepared = findAutomaticMatch(executionContext, rules);
 
         if (!prepared) {
+          const completionMatches = findCompletionMatches(executionContext, rules);
+          if (completionMatches.length > 0) {
+            const needsHardRefresh = completionMatches.some(
+              ({ rule }) => rule.trigger instanceof RegExp
+            );
+            scheduleSuggestRefresh(needsHardRefresh);
+          }
           return;
         }
 
@@ -92,12 +112,16 @@ export function activate(context: vscode.ExtensionContext): void {
         const matches = findCompletionMatches(executionContext, rules);
 
         return matches.map(({ rule, match, context: matchContext }) => {
+          const label =
+            typeof rule.trigger === 'string' ? rule.trigger : (match.completionPrefix ?? rule.id);
           const item = new vscode.CompletionItem(
-            rule.id,
+            label,
             vscode.CompletionItemKind.Snippet
           );
 
           item.detail = rule.description;
+          item.filterText = label;
+          item.sortText = String(999999 - (rule.priority ?? 0)).padStart(6, '0');
           item.insertText = match.completionPrefix ?? '';
           item.range = match.replaceRange;
           item.command = {
@@ -117,8 +141,32 @@ export function activate(context: vscode.ExtensionContext): void {
           return item;
         });
       },
-    })
+    }, ...COMPLETION_TRIGGER_CHARACTERS)
   );
+
+  context.subscriptions.push({
+    dispose() {
+      if (suggestRefreshHandle) {
+        clearTimeout(suggestRefreshHandle);
+      }
+    },
+  });
+
+  function scheduleSuggestRefresh(hardRefresh: boolean): void {
+    if (suggestRefreshHandle) {
+      clearTimeout(suggestRefreshHandle);
+    }
+
+    suggestRefreshHandle = setTimeout(async () => {
+      suggestRefreshHandle = undefined;
+
+      if (hardRefresh) {
+        await vscode.commands.executeCommand('hideSuggestWidget');
+      }
+
+      await vscode.commands.executeCommand('editor.action.triggerSuggest');
+    }, 15);
+  }
 }
 
 export function deactivate(): void {}

@@ -1,0 +1,596 @@
+{
+  "rules": [
+    {
+      "id": "math-at-alpha",
+      "description": "@a -> alpha",
+      "trigger": {
+        "type": "literal",
+        "value": "@a"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\alpha"
+      }
+    },
+    {
+      "id": "math-at-beta",
+      "description": "@b -> beta",
+      "trigger": {
+        "type": "literal",
+        "value": "@b"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\beta"
+      }
+    },
+    {
+      "id": "math-at-gamma",
+      "description": "@g -> gamma",
+      "trigger": {
+        "type": "literal",
+        "value": "@g"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\gamma"
+      }
+    },
+    {
+      "id": "math-at-delta",
+      "description": "@d -> delta",
+      "trigger": {
+        "type": "literal",
+        "value": "@d"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\delta"
+      }
+    },
+    {
+      "id": "math-at-epsilon",
+      "description": "@e -> epsilon",
+      "trigger": {
+        "type": "literal",
+        "value": "@e"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\epsilon"
+      }
+    },
+    {
+      "id": "math-at-varepsilon",
+      "description": "@ve -> varepsilon",
+      "trigger": {
+        "type": "literal",
+        "value": "@ve"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 235,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\varepsilon"
+      }
+    },
+    {
+      "id": "math-at-zeta",
+      "description": "@z -> zeta",
+      "trigger": {
+        "type": "literal",
+        "value": "@z"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\zeta"
+      }
+    },
+    {
+      "id": "math-at-eta",
+      "description": "@h -> eta",
+      "trigger": {
+        "type": "literal",
+        "value": "@h"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\eta"
+      }
+    },
+    {
+      "id": "math-at-theta",
+      "description": "@q -> theta",
+      "trigger": {
+        "type": "literal",
+        "value": "@q"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\theta"
+      }
+    },
+    {
+      "id": "math-at-vartheta",
+      "description": "@vq -> vartheta",
+      "trigger": {
+        "type": "literal",
+        "value": "@vq"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 235,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\vartheta"
+      }
+    },
+    {
+      "id": "math-at-iota",
+      "description": "@i -> iota",
+      "trigger": {
+        "type": "literal",
+        "value": "@i"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\iota"
+      }
+    },
+    {
+      "id": "math-at-kappa",
+      "description": "@k -> kappa",
+      "trigger": {
+        "type": "literal",
+        "value": "@k"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\kappa"
+      }
+    },
+    {
+      "id": "math-at-lambda",
+      "description": "@l -> lambda",
+      "trigger": {
+        "type": "literal",
+        "value": "@l"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\lambda"
+      }
+    },
+    {
+      "id": "math-at-mu",
+      "description": "@m -> mu",
+      "trigger": {
+        "type": "literal",
+        "value": "@m"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\mu"
+      }
+    },
+    {
+      "id": "math-at-nu",
+      "description": "@n -> nu",
+      "trigger": {
+        "type": "literal",
+        "value": "@n"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\nu"
+      }
+    },
+    {
+      "id": "math-at-xi",
+      "description": "@x -> xi",
+      "trigger": {
+        "type": "literal",
+        "value": "@x"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\xi"
+      }
+    },
+    {
+      "id": "math-at-pi",
+      "description": "@p -> pi",
+      "trigger": {
+        "type": "literal",
+        "value": "@p"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\pi"
+      }
+    },
+    {
+      "id": "math-at-rho",
+      "description": "@r -> rho",
+      "trigger": {
+        "type": "literal",
+        "value": "@r"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\rho"
+      }
+    },
+    {
+      "id": "math-at-sigma",
+      "description": "@s -> sigma",
+      "trigger": {
+        "type": "literal",
+        "value": "@s"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\sigma"
+      }
+    },
+    {
+      "id": "math-at-tau",
+      "description": "@t -> tau",
+      "trigger": {
+        "type": "literal",
+        "value": "@t"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\tau"
+      }
+    },
+    {
+      "id": "math-at-upsilon",
+      "description": "@u -> upsilon",
+      "trigger": {
+        "type": "literal",
+        "value": "@u"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\upsilon"
+      }
+    },
+    {
+      "id": "math-at-phi",
+      "description": "@f -> phi",
+      "trigger": {
+        "type": "literal",
+        "value": "@f"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\phi"
+      }
+    },
+    {
+      "id": "math-at-varphi",
+      "description": "@vf -> varphi",
+      "trigger": {
+        "type": "literal",
+        "value": "@vf"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 235,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\varphi"
+      }
+    },
+    {
+      "id": "math-at-chi",
+      "description": "@c -> chi",
+      "trigger": {
+        "type": "literal",
+        "value": "@c"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\chi"
+      }
+    },
+    {
+      "id": "math-at-psi",
+      "description": "@y -> psi",
+      "trigger": {
+        "type": "literal",
+        "value": "@y"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\psi"
+      }
+    },
+    {
+      "id": "math-at-omega",
+      "description": "@o -> omega",
+      "trigger": {
+        "type": "literal",
+        "value": "@o"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 240,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\omega"
+      }
+    },
+    {
+      "id": "math-at-Gamma",
+      "description": "@G -> Gamma",
+      "trigger": {
+        "type": "literal",
+        "value": "@G"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 230,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\Gamma"
+      }
+    },
+    {
+      "id": "math-at-Delta",
+      "description": "@D -> Delta",
+      "trigger": {
+        "type": "literal",
+        "value": "@D"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 230,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\Delta"
+      }
+    },
+    {
+      "id": "math-at-Theta",
+      "description": "@Q -> Theta",
+      "trigger": {
+        "type": "literal",
+        "value": "@Q"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 230,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\Theta"
+      }
+    },
+    {
+      "id": "math-at-Lambda",
+      "description": "@L -> Lambda",
+      "trigger": {
+        "type": "literal",
+        "value": "@L"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 230,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\Lambda"
+      }
+    },
+    {
+      "id": "math-at-Xi",
+      "description": "@X -> Xi",
+      "trigger": {
+        "type": "literal",
+        "value": "@X"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 230,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\Xi"
+      }
+    },
+    {
+      "id": "math-at-Pi",
+      "description": "@P -> Pi",
+      "trigger": {
+        "type": "literal",
+        "value": "@P"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 230,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\Pi"
+      }
+    },
+    {
+      "id": "math-at-Sigma",
+      "description": "@S -> Sigma",
+      "trigger": {
+        "type": "literal",
+        "value": "@S"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 230,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\Sigma"
+      }
+    },
+    {
+      "id": "math-at-Upsilon",
+      "description": "@U -> Upsilon",
+      "trigger": {
+        "type": "literal",
+        "value": "@U"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 230,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\Upsilon"
+      }
+    },
+    {
+      "id": "math-at-Phi",
+      "description": "@F -> Phi",
+      "trigger": {
+        "type": "literal",
+        "value": "@F"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 230,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\Phi"
+      }
+    },
+    {
+      "id": "math-at-Psi",
+      "description": "@Y -> Psi",
+      "trigger": {
+        "type": "literal",
+        "value": "@Y"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 230,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\Psi"
+      }
+    },
+    {
+      "id": "math-at-Omega",
+      "description": "@O -> Omega",
+      "trigger": {
+        "type": "literal",
+        "value": "@O"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 230,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\Omega"
+      }
+    }
+  ]
+}

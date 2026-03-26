@@ -36,10 +36,29 @@ export interface MatrixExpansionDefinition {
   order?: 'row';
 }
 
+export interface DynamicMatrixExpansionDefinition {
+  type: 'matrix-dynamic';
+  environmentMap: Record<string, string>;
+  rowsFromGroup: number;
+  colsFromGroup?: number;
+  tabstopStart?: number;
+  order?: 'row';
+}
+
+export interface DynamicVectorExpansionDefinition {
+  type: 'vector-dynamic';
+  orientation: 'column' | 'row';
+  sizeFromGroup: number;
+  environment?: string;
+  tabstopStart?: number;
+}
+
 export type RuleExpansionDefinition =
   | SnippetExpansionDefinition
   | TemplateExpansionDefinition
-  | MatrixExpansionDefinition;
+  | MatrixExpansionDefinition
+  | DynamicMatrixExpansionDefinition
+  | DynamicVectorExpansionDefinition;
 
 export interface MatchResult {
   matched: boolean;

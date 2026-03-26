@@ -1,0 +1,60 @@
+{
+  "rules": [
+    {
+      "id": "math-derivative",
+      "description": "一阶导数",
+      "trigger": {
+        "type": "literal",
+        "value": "diff"
+      },
+      "context": "math",
+      "priority": 210,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\frac{\\mathrm{d}${1:y}}{\\mathrm{d}${2:x}}$0"
+      }
+    },
+    {
+      "id": "math-second-derivative",
+      "description": "二阶导数",
+      "trigger": {
+        "type": "literal",
+        "value": "2diff"
+      },
+      "context": "math",
+      "priority": 210,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\frac{\\mathrm{d}^2${1:y}}{\\mathrm{d}${2:x}^2}$0"
+      }
+    },
+    {
+      "id": "math-third-derivative",
+      "description": "三阶导数",
+      "trigger": {
+        "type": "literal",
+        "value": "3diff"
+      },
+      "context": "math",
+      "priority": 210,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\frac{\\mathrm{d}^3${1:y}}{\\mathrm{d}${2:x}^3}$0"
+      }
+    },
+    {
+      "id": "math-partial-derivative",
+      "description": "偏导数",
+      "trigger": {
+        "type": "literal",
+        "value": "pd"
+      },
+      "context": "math",
+      "priority": 210,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\frac{\\partial ${1:f}}{\\partial ${2:x}}$0"
+      }
+    }
+  ]
+}

@@ -24,19 +24,40 @@ Current prototype features:
 
 Rules now live outside the TypeScript source:
 
-- `rules/math/basic.json`
-- `rules/math/environments.json`
-- `rules/math/matrix.json`
-- `rules/math/regex.json`
+- `rules/markdown/wrappers/math.json`
+- `rules/math/core/fractions.json`
+- `rules/math/symbols/blackboard.json`
+- `rules/math/structured/alignment.json`
+- `rules/math/linear-algebra/matrices.json`
+- `rules/latex/document/sectioning.json`
+- `rules/latex/environments/lists.json`
+- `rules/latex/theorem-like/basic.json`
 
 The extension watches `rules/**/*.json` and reloads automatically. You can also run the command `Personal Math Snippets: Reload Rules`.
 
 ## Current sample rules
 
+- `im` / `dm` for Markdown math wrappers
 - `RR` -> `\mathbb{R}`
+- `@a` -> `\alpha`, `@g` -> `\gamma`, `@o` -> `\omega`, `@Q` -> `\Theta`
+- `alpha` / `delta` / `omega` via completion suggestions
+- `>=` / `<=` -> `\geqslant` / `\leqslant`
+- `sim` / `approx` / `bot` / `...` / `cdot` for common math symbols
+- `sinh` / `cosh` / `ln` / `log` / `limsup` as automatic operator names
+- `sin` / `cos` / `tan` / `lim` via completion to avoid prefix conflicts
+- postfix decorations like `xhat` / `xdot` / `xtilde`, plus `dot` / `ddot` / `tilde` templates
+- note-derived symbols like `nabla` / `otimes` / `oplus` / `perp` / `iff`
+- low-priority direct command aliases like `mathbb` -> `\mathbb`, `rightarrow` -> `\rightarrow`, `section` -> `\section`
 - `fr` -> `\frac{$1}{$2}`
+- `int` / `nint` / `iint` / `iiint` / `oint` for integral templates
+- `sum` / `prod` for large operator templates
 - `ali` -> `aligned` environment
-- `bmat3` -> 3x3 `bmatrix`
+- `case` -> `cases` environment
+- `bmat4` -> 4x4 `bmatrix`
+- `sec` / `subsec` / `para` for LaTeX sectioning
+- `item` / `enum` / `beg` for LaTeX environments
+- `thm` / `def` / `exa` / `proof` for theorem-like environments
+- `lem` / `cor` for theorem-like environments used in notes
 - regex `expr/` -> `\frac{expr}{$1}`
 
 ## Rule schema

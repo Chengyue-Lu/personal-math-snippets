@@ -1,0 +1,31 @@
+{
+  "rules": [
+    {
+      "id": "math-cmd-dagger",
+      "description": "直转: \\dagger",
+      "trigger": { "type": "literal", "value": "dagger" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\dagger" }
+    },
+    {
+      "id": "math-cmd-circ",
+      "description": "直转: \\circ",
+      "trigger": { "type": "literal", "value": "circ" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\circ" }
+    },
+    {
+      "id": "math-cmd-dots",
+      "description": "直转: \\dots",
+      "trigger": { "type": "literal", "value": "dots" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\dots" }
+    }
+  ]
+}

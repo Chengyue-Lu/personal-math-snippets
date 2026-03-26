@@ -1,34 +1,34 @@
 {
   "rules": [
     {
-      "id": "math-real",
-      "description": "Expand RR to real numbers",
+      "id": "math-superscript-generic",
+      "description": "通用上标",
       "trigger": {
         "type": "literal",
-        "value": "RR"
+        "value": "pow"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 190,
+      "expansion": {
+        "type": "snippet",
+        "body": "^{${1:2}}$0"
+      }
+    },
+    {
+      "id": "math-transpose",
+      "description": "转置",
+      "trigger": {
+        "type": "literal",
+        "value": "TR"
       },
       "context": "math",
       "automatic": true,
       "inWord": true,
-      "priority": 300,
+      "priority": 260,
       "expansion": {
         "type": "snippet",
-        "body": "\\mathbb{R}"
-      }
-    },
-    {
-      "id": "math-frac",
-      "description": "Fraction skeleton",
-      "trigger": {
-        "type": "literal",
-        "value": "fr"
-      },
-      "context": "math",
-      "inWord": true,
-      "priority": 200,
-      "expansion": {
-        "type": "snippet",
-        "body": "\\frac{$1}{$2}$0"
+        "body": "^{\\top}"
       }
     }
   ]

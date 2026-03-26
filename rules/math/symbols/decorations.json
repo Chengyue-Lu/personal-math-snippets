@@ -1,0 +1,163 @@
+{
+  "rules": [
+    {
+      "id": "math-hat-postfix",
+      "description": "后缀 hat 装饰",
+      "trigger": {
+        "type": "regex",
+        "pattern": "((?:\\\\[A-Za-z]+|\\{[^}]+\\}|[A-Za-z]))hat"
+      },
+      "context": "math",
+      "automatic": true,
+      "priority": 260,
+      "expansion": {
+        "type": "template",
+        "body": "\\hat{{bracedmatch:1}}"
+      }
+    },
+    {
+      "id": "math-bar-postfix",
+      "description": "后缀 bar 装饰",
+      "trigger": {
+        "type": "regex",
+        "pattern": "((?:\\\\[A-Za-z]+|\\{[^}]+\\}|[A-Za-z]))bar"
+      },
+      "context": "math",
+      "automatic": true,
+      "priority": 260,
+      "expansion": {
+        "type": "template",
+        "body": "\\bar{{bracedmatch:1}}"
+      }
+    },
+    {
+      "id": "math-tilde-postfix",
+      "description": "后缀 tilde 装饰",
+      "trigger": {
+        "type": "regex",
+        "pattern": "((?:\\\\[A-Za-z]+|\\{[^}]+\\}|[A-Za-z]))tilde"
+      },
+      "context": "math",
+      "automatic": true,
+      "priority": 260,
+      "expansion": {
+        "type": "template",
+        "body": "\\tilde{{bracedmatch:1}}"
+      }
+    },
+    {
+      "id": "math-dot-postfix",
+      "description": "后缀 dot 装饰",
+      "trigger": {
+        "type": "regex",
+        "pattern": "(?!(?:cdot|ddot|ldot|vdot)$)((?:\\\\[A-Za-z]+|\\{[^}]+\\}|[A-Za-z]))dot"
+      },
+      "context": "math",
+      "automatic": true,
+      "priority": 260,
+      "expansion": {
+        "type": "template",
+        "body": "\\dot{{bracedmatch:1}}"
+      }
+    },
+    {
+      "id": "math-ddot-postfix",
+      "description": "后缀 ddot 装饰",
+      "trigger": {
+        "type": "regex",
+        "pattern": "((?:\\\\[A-Za-z]+|\\{[^}]+\\}|[A-Za-z]))ddot"
+      },
+      "context": "math",
+      "automatic": true,
+      "priority": 270,
+      "expansion": {
+        "type": "template",
+        "body": "\\ddot{{bracedmatch:1}}"
+      }
+    },
+    {
+      "id": "math-hat",
+      "description": "hat 装饰模板",
+      "trigger": {
+        "type": "literal",
+        "value": "hat"
+      },
+      "context": "math",
+      "priority": 180,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\hat{$1}$0"
+      }
+    },
+    {
+      "id": "math-bar",
+      "description": "bar 装饰模板",
+      "trigger": {
+        "type": "literal",
+        "value": "bar"
+      },
+      "context": "math",
+      "priority": 180,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\bar{$1}$0"
+      }
+    },
+    {
+      "id": "math-tilde",
+      "description": "tilde 装饰模板",
+      "trigger": {
+        "type": "literal",
+        "value": "tilde"
+      },
+      "context": "math",
+      "priority": 180,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\tilde{$1}$0"
+      }
+    },
+    {
+      "id": "math-dot",
+      "description": "dot 装饰模板",
+      "trigger": {
+        "type": "literal",
+        "value": "dot"
+      },
+      "context": "math",
+      "priority": 180,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\dot{$1}$0"
+      }
+    },
+    {
+      "id": "math-ddot",
+      "description": "ddot 装饰模板",
+      "trigger": {
+        "type": "literal",
+        "value": "ddot"
+      },
+      "context": "math",
+      "priority": 180,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\ddot{$1}$0"
+      }
+    },
+    {
+      "id": "math-vec",
+      "description": "vec 装饰",
+      "trigger": {
+        "type": "literal",
+        "value": "vec"
+      },
+      "context": "math",
+      "priority": 180,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\vec{$1}$0"
+      }
+    }
+  ]
+}

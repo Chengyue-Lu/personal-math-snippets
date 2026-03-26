@@ -1,0 +1,72 @@
+{
+  "rules": [
+    {
+      "id": "md-inline-math-dollar",
+      "description": "Markdown 行内数学环境 $...$",
+      "trigger": {
+        "type": "literal",
+        "value": "im"
+      },
+      "context": "text",
+      "languages": [
+        "markdown"
+      ],
+      "priority": 300,
+      "expansion": {
+        "type": "snippet",
+        "body": "$$1$ $0"
+      }
+    },
+    {
+      "id": "md-display-math-dollar",
+      "description": "Markdown 行间数学环境 $$...$$",
+      "trigger": {
+        "type": "literal",
+        "value": "dm"
+      },
+      "context": "text",
+      "languages": [
+        "markdown"
+      ],
+      "priority": 300,
+      "expansion": {
+        "type": "snippet",
+        "body": "$$\n$1\n$$\n$0"
+      }
+    },
+    {
+      "id": "md-inline-math-bracket",
+      "description": "Markdown 行内数学环境 \\(...\\)",
+      "trigger": {
+        "type": "literal",
+        "value": "mk"
+      },
+      "context": "text",
+      "languages": [
+        "markdown"
+      ],
+      "priority": 260,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\($1\\)$0"
+      }
+    },
+    {
+      "id": "md-display-math-bracket",
+      "description": "Markdown 行间数学环境 \\[...\\]",
+      "trigger": {
+        "type": "literal",
+        "value": "dmk"
+      },
+      "context": "text",
+      "languages": [
+        "markdown"
+      ],
+      "priority": 260,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\[\n$1\n\\]\n$0"
+      }
+    }
+  ]
+}

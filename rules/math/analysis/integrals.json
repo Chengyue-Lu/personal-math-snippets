@@ -1,0 +1,139 @@
+{
+  "rules": [
+    {
+      "id": "math-integral-definite",
+      "description": "单积分（带上下限）",
+      "trigger": {
+        "type": "literal",
+        "value": "int"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 205,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\int_{${1:-\\infty}}^{${2:\\infty}} ${3:f(x)} \\, \\mathrm{d}${4:x}$0"
+      }
+    },
+    {
+      "id": "math-integral-indefinite",
+      "description": "单积分（不定积分）",
+      "trigger": {
+        "type": "literal",
+        "value": "nint"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 204,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\int ${1:f(x)} \\, \\mathrm{d}${2:x}$0"
+      }
+    },
+    {
+      "id": "math-double-integral",
+      "description": "二重积分",
+      "trigger": {
+        "type": "literal",
+        "value": "iint"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 203,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\iint ${1:f(x,y)} \\, \\mathrm{d}${2:A}$0"
+      }
+    },
+    {
+      "id": "math-triple-integral",
+      "description": "三重积分",
+      "trigger": {
+        "type": "literal",
+        "value": "iiint"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 202,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\iiint ${1:f(x,y,z)} \\, \\mathrm{d}${2:V}$0"
+      }
+    },
+    {
+      "id": "math-double-integral-alias",
+      "description": "二重积分别名",
+      "trigger": {
+        "type": "literal",
+        "value": "niint"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 201,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\iint ${1:f(x,y)} \\, \\mathrm{d}${2:A}$0"
+      }
+    },
+    {
+      "id": "math-triple-integral-alias",
+      "description": "三重积分别名",
+      "trigger": {
+        "type": "literal",
+        "value": "niiint"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 200,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\iiint ${1:f(x,y,z)} \\, \\mathrm{d}${2:V}$0"
+      }
+    },
+    {
+      "id": "math-contour-integral",
+      "description": "圈积分",
+      "trigger": {
+        "type": "literal",
+        "value": "oint"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 199,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\oint ${1:f(z)} \\, \\mathrm{d}${2:z}$0"
+      }
+    },
+    {
+      "id": "math-summation",
+      "description": "求和",
+      "trigger": {
+        "type": "literal",
+        "value": "sum"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 198,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\sum_{${1:k}=${2:0}}^{${3:\\infty}} ${4:a_${1}}$0"
+      }
+    },
+    {
+      "id": "math-product",
+      "description": "连乘",
+      "trigger": {
+        "type": "literal",
+        "value": "prod"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 197,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\prod_{${1:k}=${2:1}}^{${3:n}} ${4:a_${1}}$0"
+      }
+    }
+  ]
+}
