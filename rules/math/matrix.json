@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "id": "math-bmatrix-3",
+      "description": "3x3 bmatrix",
+      "trigger": {
+        "type": "literal",
+        "value": "bmat3"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 180,
+      "expansion": {
+        "type": "matrix",
+        "environment": "bmatrix",
+        "rows": 3,
+        "cols": 3,
+        "tabstopStart": 1,
+        "order": "row"
+      }
+    }
+  ]
+}

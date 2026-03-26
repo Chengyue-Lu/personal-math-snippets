@@ -1,0 +1,36 @@
+{
+  "name": "personal-math-snippets",
+  "displayName": "Personal Math Snippets",
+  "description": "A small VS Code extension prototype for math-aware custom snippets in Markdown and LaTeX.",
+  "version": "0.0.1",
+  "publisher": "lcy20",
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:markdown",
+    "onLanguage:latex",
+    "onCommand:personalMathSnippets.reloadRules"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "personalMathSnippets.reloadRules",
+        "title": "Personal Math Snippets: Reload Rules"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/vscode": "^1.95.0",
+    "typescript": "^5.8.3"
+  }
+}

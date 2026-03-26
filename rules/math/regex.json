@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "id": "math-auto-fraction",
+      "description": "Turn expr/ into a fraction",
+      "trigger": {
+        "type": "regex",
+        "pattern": "((?:\\\\?[A-Za-z]+|\\d+(?:\\.\\d+)?)(?:[_^]\\{?[\\w\\d]+\\}?)?)/"
+      },
+      "context": "math",
+      "automatic": true,
+      "priority": 250,
+      "expansion": {
+        "type": "template",
+        "body": "\\frac{{match:1}}{$1}$0"
+      }
+    }
+  ]
+}

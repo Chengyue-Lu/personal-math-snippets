@@ -1,0 +1,35 @@
+{
+  "rules": [
+    {
+      "id": "math-real",
+      "description": "Expand RR to real numbers",
+      "trigger": {
+        "type": "literal",
+        "value": "RR"
+      },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 300,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\mathbb{R}"
+      }
+    },
+    {
+      "id": "math-frac",
+      "description": "Fraction skeleton",
+      "trigger": {
+        "type": "literal",
+        "value": "fr"
+      },
+      "context": "math",
+      "inWord": true,
+      "priority": 200,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\frac{$1}{$2}$0"
+      }
+    }
+  ]
+}

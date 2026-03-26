@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "id": "math-aligned",
+      "description": "Aligned environment",
+      "trigger": {
+        "type": "literal",
+        "value": "ali"
+      },
+      "context": "math",
+      "priority": 150,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\begin{aligned}\n\t$1\n\\end{aligned}$0"
+      }
+    }
+  ]
+}
