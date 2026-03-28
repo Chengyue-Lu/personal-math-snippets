@@ -5,6 +5,7 @@
   "version": "0.0.2",
   "publisher": "Nivisomnia",
   "license": "MIT",
+  "icon": "images/icon.png",
   "engines": {
     "vscode": "^1.95.0"
   },
