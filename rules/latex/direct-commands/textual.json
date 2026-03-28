@@ -8,7 +8,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\section" }
+      "expansion": { "type": "snippet", "body": "\\section{$1}$0" }
     },
     {
       "id": "latex-cmd-subsection",
@@ -18,7 +18,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\subsection" }
+      "expansion": { "type": "snippet", "body": "\\subsection{$1}$0" }
     },
     {
       "id": "latex-cmd-subsubsection",
@@ -28,7 +28,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\subsubsection" }
+      "expansion": { "type": "snippet", "body": "\\subsubsection{$1}$0" }
     },
     {
       "id": "latex-cmd-paragraph",
@@ -38,7 +38,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\paragraph" }
+      "expansion": { "type": "snippet", "body": "\\paragraph{$1}$0" }
     },
     {
       "id": "latex-cmd-begin",
@@ -48,7 +48,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\begin" }
+      "expansion": { "type": "snippet", "body": "\\begin{$1}$0" }
     },
     {
       "id": "latex-cmd-end",
@@ -58,7 +58,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\end" }
+      "expansion": { "type": "snippet", "body": "\\end{$1}$0" }
     },
     {
       "id": "latex-cmd-includegraphics",
@@ -68,7 +68,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\includegraphics" }
+      "expansion": { "type": "snippet", "body": "\\includegraphics{$1}$0" }
     },
     {
       "id": "latex-cmd-caption",
@@ -78,7 +78,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\caption" }
+      "expansion": { "type": "snippet", "body": "\\caption{$1}$0" }
     },
     {
       "id": "latex-cmd-label",
@@ -88,7 +88,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\label" }
+      "expansion": { "type": "snippet", "body": "\\label{$1}$0" }
     },
     {
       "id": "latex-cmd-ref",
@@ -98,7 +98,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\ref" }
+      "expansion": { "type": "snippet", "body": "\\ref{$1}$0" }
     },
     {
       "id": "latex-cmd-usepackage",
@@ -108,7 +108,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\usepackage" }
+      "expansion": { "type": "snippet", "body": "\\usepackage{$1}$0" }
     },
     {
       "id": "latex-cmd-documentclass",
@@ -118,7 +118,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\documentclass" }
+      "expansion": { "type": "snippet", "body": "\\documentclass{$1}$0" }
     },
     {
       "id": "latex-cmd-maketitle",
@@ -168,7 +168,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\vspace" }
+      "expansion": { "type": "snippet", "body": "\\vspace{$1}$0" }
     },
     {
       "id": "latex-cmd-hline",
@@ -188,7 +188,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\setcounter" }
+      "expansion": { "type": "snippet", "body": "\\setcounter{$1}{$2}$0" }
     },
     {
       "id": "latex-cmd-author",
@@ -198,7 +198,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\author" }
+      "expansion": { "type": "snippet", "body": "\\author{$1}$0" }
     },
     {
       "id": "latex-cmd-title",
@@ -208,7 +208,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\title" }
+      "expansion": { "type": "snippet", "body": "\\title{$1}$0" }
     },
     {
       "id": "latex-cmd-date",
@@ -218,7 +218,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\date" }
+      "expansion": { "type": "snippet", "body": "\\date{$1}$0" }
     },
     {
       "id": "latex-cmd-institute",
@@ -228,7 +228,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\institute" }
+      "expansion": { "type": "snippet", "body": "\\institute{$1}$0" }
     },
     {
       "id": "latex-cmd-zhtoday",

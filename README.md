@@ -1,79 +1,87 @@
-# Personal Math Snippets Prototype
+# Personal Math Snippets
 
-This folder contains a minimal VS Code extension prototype for math-aware snippets.
+Personal Math Snippets 是一个面向 `Markdown` 和 `LaTeX` 的 VS Code 数学输入扩展。
 
-Current prototype features:
+它的目标不是提供一套通用模板库，而是提供更顺手的数学输入体验：
 
-- math-context detection for `markdown` and `latex`
-- static string rules
-- regex rules
-- automatic expansion
-- completion-based expansion
-- external rule files loaded from `rules/**/*.json`
-- multi-file rule organization by category
+- 识别数学环境与文本环境
+- 同时支持自动展开和候选栏展开
+- 支持动态矩阵、动态向量、动态根式
+- 支持 Markdown 与 LaTeX 共用的大部分数学规则
+- 支持按分组关闭内置规则
 
-## Quick start
+## 安装
 
-1. Run `npm install`
-2. Run `npm run compile`
-3. Open this folder in VS Code
-4. Press `F5` to launch an Extension Development Host
-5. In the new window, test inside Markdown or LaTeX files
+如果你已经拿到了 `.vsix` 安装包：
 
-## Rule layout
+1. 在 VS Code 中执行 `Extensions: Install from VSIX...`
+2. 选择扩展安装包
+3. 安装完成后重载 VS Code
 
-Rules now live outside the TypeScript source:
+## 使用方式
 
-- `rules/markdown/wrappers/math.json`
-- `rules/math/core/fractions.json`
-- `rules/math/symbols/blackboard.json`
-- `rules/math/structured/alignment.json`
-- `rules/math/linear-algebra/matrices.json`
-- `rules/latex/document/sectioning.json`
-- `rules/latex/environments/lists.json`
-- `rules/latex/theorem-like/basic.json`
+本扩展有两种主要触发方式：
 
-The extension watches `rules/**/*.json` and reloads automatically. You can also run the command `Personal Math Snippets: Reload Rules`.
+- 自动展开：输入完整 trigger 后立即替换
+- 候选栏展开：输入完整 trigger 后，从建议列表中确认展开
 
-## Current sample rules
+常见示例：
 
-- `im` / `dm` for Markdown math wrappers
-- `RR` -> `\mathbb{R}`
-- `@a` -> `\alpha`, `@g` -> `\gamma`, `@o` -> `\omega`, `@Q` -> `\Theta`
-- `alpha` / `delta` / `omega` via completion suggestions
-- `>=` / `<=` -> `\geqslant` / `\leqslant`
-- `sim` / `approx` / `bot` / `...` / `cdot` for common math symbols
-- `sinh` / `cosh` / `ln` / `log` / `limsup` as automatic operator names
-- `sin` / `cos` / `tan` / `lim` via completion to avoid prefix conflicts
-- postfix decorations like `xhat` / `xdot` / `xtilde`, plus `dot` / `ddot` / `tilde` templates
-- note-derived symbols like `nabla` / `otimes` / `oplus` / `perp` / `iff`
-- low-priority direct command aliases like `mathbb` -> `\mathbb`, `rightarrow` -> `\rightarrow`, `section` -> `\section`
-- `fr` -> `\frac{$1}{$2}`
-- `int` / `nint` / `iint` / `iiint` / `oint` for integral templates
-- `sum` / `prod` for large operator templates
-- `ali` -> `aligned` environment
-- `case` -> `cases` environment
-- `bmat4` -> 4x4 `bmatrix`
-- `sec` / `subsec` / `para` for LaTeX sectioning
-- `item` / `enum` / `beg` for LaTeX environments
-- `thm` / `def` / `exa` / `proof` for theorem-like environments
-- `lem` / `cor` for theorem-like environments used in notes
-- regex `expr/` -> `\frac{expr}{$1}`
+- `im`、`dm`：插入行内/行间数学环境
+- `fr`：插入 `\frac{...}{...}`
+- `@a`：自动展开为 `\alpha`
+- `alpha`：在候选栏中展开为 `\alpha`
+- `bmat4`：生成 `4x4` 矩阵模板
+- `sq3`：生成 `\sqrt[3]{...}`
+- `tt`：生成 `\text{...}`
+- `sum`、`prod`、`int`、`oint`：常用大算子模板
 
-## Rule schema
+## 作用域
 
-Each JSON file contains:
+- 在 `Markdown` 中，数学规则只在数学环境内生效；数学包裹器规则可在普通文本中使用
+- 在 `LaTeX` 中，数学规则只在数学环境内生效；文档结构、环境、文本格式规则可在普通文本中使用
+- 数学包裹器 `im` / `dm` / `mk` / `dmk` 同时支持 Markdown 和 LaTeX 文本环境
+
+## 命令
+
+命令面板中可用：
+
+- `Personal Math Snippets: Reload Rules`
+- `Personal Math Snippets: Open Rule Reference`
+- `Personal Math Snippets: Open Rules Folder`
+
+安装完成后，如果想查看完整规则总表与测试说明，直接在命令面板运行 `Personal Math Snippets: Open Rule Reference` 即可。
+
+`Personal Math Snippets: Open Rules Folder` 会打开当前扩展实际使用的内置规则目录，方便查看或修改规则文件。
+
+## 设置
+
+支持通过设置按分组关闭内置规则：
+
+- `personalMathSnippets.disabledRuleGroups`
+
+这个设置接收一个字符串数组，每项都是相对 `rules/` 的路径前缀。
+
+示例：
 
 ```json
 {
-  "rules": []
+  "personalMathSnippets.disabledRuleGroups": [
+    "math/symbols",
+    "latex/environments",
+    "markdown/wrappers"
+  ]
 }
 ```
 
-Each rule currently supports:
+## 规则说明
 
-- `trigger.type`: `literal` or `regex`
-- `context`: `math`, `text`, or `any`
-- `expansion.type`: `snippet`, `template`, or `matrix`
+完整规则总表与测试说明请查看：
 
-The goal of this prototype is to establish the engine shape first, then adapt the trigger design to your writing habits.
+- `docs/testing-guide.md`
+
+## 开发说明
+
+如果你需要扩展规则、修改加载逻辑或参与开发，请查看：
+
+- `docs/development.md`

@@ -1,4 +1,5 @@
 import * as vscode from 'vscode';
+import * as path from 'path';
 import {
   applyCompletionArgs,
   applyPreparedMatch,
@@ -9,9 +10,13 @@ import {
   sortRules,
 } from './engine';
 import { loadRulesFromExtension } from './ruleLoader';
-import { CompletionCommandArgs } from './types';
+import { CompletionCommandArgs, RuleDefinition } from './types';
 
 const COMMAND_EXPAND_COMPLETION = 'personalMathSnippets.expandCompletion';
+const COMMAND_OPEN_RULES_FOLDER = 'personalMathSnippets.openRulesFolder';
+const COMMAND_OPEN_RULE_REFERENCE = 'personalMathSnippets.openRuleReference';
+const CONFIG_SECTION = 'personalMathSnippets';
+const CONFIG_DISABLED_GROUPS = 'disabledRuleGroups';
 const COMPLETION_TRIGGER_CHARACTERS = [
   ...'abcdefghijklmnopqrstuvwxyz',
   ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ',
@@ -24,10 +29,17 @@ const COMPLETION_TRIGGER_CHARACTERS = [
   '!',
   '/',
 ];
+const SUGGEST_REFRESH_CHARACTERS = new Set([
+  ...COMPLETION_TRIGGER_CHARACTERS,
+  '<',
+  '.',
+]);
 
 export function activate(context: vscode.ExtensionContext): void {
   let rules = loadAndSortRules(context.extensionPath);
   let suggestRefreshHandle: NodeJS.Timeout | undefined;
+  const rulesDirectory = path.join(context.extensionPath, 'rules');
+  const ruleReferencePath = path.join(context.extensionPath, 'docs', 'testing-guide.md');
   const selector: vscode.DocumentSelector = [
     { language: 'markdown', scheme: 'file' },
     { language: 'markdown', scheme: 'untitled' },
@@ -41,6 +53,35 @@ export function activate(context: vscode.ExtensionContext): void {
     })
   );
 
+  context.subscriptions.push(
+    vscode.commands.registerCommand(COMMAND_OPEN_RULES_FOLDER, async () => {
+      const uri = vscode.Uri.file(rulesDirectory);
+      await vscode.commands.executeCommand('revealFileInOS', uri);
+      void vscode.env.clipboard.writeText(rulesDirectory);
+      vscode.window.showInformationMessage(
+        `Opened rules folder and copied its path: ${rulesDirectory}`
+      );
+    })
+  );
+
+  context.subscriptions.push(
+    vscode.commands.registerCommand(COMMAND_OPEN_RULE_REFERENCE, async () => {
+      try {
+        const document = await vscode.workspace.openTextDocument(
+          vscode.Uri.file(ruleReferencePath)
+        );
+        await vscode.window.showTextDocument(document, {
+          preview: false,
+          preserveFocus: false,
+        });
+      } catch {
+        vscode.window.showErrorMessage(
+          'Rule reference is not available in the current extension package.'
+        );
+      }
+    })
+  );
+
   const watcher = vscode.workspace.createFileSystemWatcher(
     new vscode.RelativePattern(context.extensionPath, 'rules/**/*.json')
   );
@@ -51,6 +92,14 @@ export function activate(context: vscode.ExtensionContext): void {
   watcher.onDidChange(handleRuleChange);
   watcher.onDidDelete(handleRuleChange);
   context.subscriptions.push(watcher);
+
+  context.subscriptions.push(
+    vscode.workspace.onDidChangeConfiguration((event) => {
+      if (event.affectsConfiguration(CONFIG_SECTION)) {
+        rules = loadAndSortRules(context.extensionPath);
+      }
+    })
+  );
 
   context.subscriptions.push(
     vscode.commands.registerTextEditorCommand(
@@ -78,7 +127,13 @@ export function activate(context: vscode.ExtensionContext): void {
         }
 
         const change = event.contentChanges[0];
-        if (!change || change.text.length !== 1) {
+        if (!change) {
+          return;
+        }
+
+        if (change.text.length !== 1) {
+          clearSuggestRefresh();
+          await vscode.commands.executeCommand('hideSuggestWidget');
           return;
         }
 
@@ -87,6 +142,12 @@ export function activate(context: vscode.ExtensionContext): void {
         const prepared = findAutomaticMatch(executionContext, rules);
 
         if (!prepared) {
+          if (!shouldRefreshSuggestForCharacter(change.text)) {
+            clearSuggestRefresh();
+            await vscode.commands.executeCommand('hideSuggestWidget');
+            return;
+          }
+
           const completionMatches = findCompletionMatches(executionContext, rules);
           if (completionMatches.length > 0) {
             const needsHardRefresh = completionMatches.some(
@@ -153,9 +214,7 @@ export function activate(context: vscode.ExtensionContext): void {
   });
 
   function scheduleSuggestRefresh(hardRefresh: boolean): void {
-    if (suggestRefreshHandle) {
-      clearTimeout(suggestRefreshHandle);
-    }
+    clearSuggestRefresh();
 
     suggestRefreshHandle = setTimeout(async () => {
       suggestRefreshHandle = undefined;
@@ -167,6 +226,13 @@ export function activate(context: vscode.ExtensionContext): void {
       await vscode.commands.executeCommand('editor.action.triggerSuggest');
     }, 15);
   }
+
+  function clearSuggestRefresh(): void {
+    if (suggestRefreshHandle) {
+      clearTimeout(suggestRefreshHandle);
+      suggestRefreshHandle = undefined;
+    }
+  }
 }
 
 export function deactivate(): void {}
@@ -177,11 +243,17 @@ function loadAndSortRules(
 ): ReturnType<typeof sortRules> {
   try {
     const loaded = loadRulesFromExtension(extensionPath);
-    const sorted = sortRules(loaded.rules);
+    const filtered = applyRuleGroupSettings(loaded.rules);
+    const sorted = sortRules(filtered);
 
     if (notify) {
+      const disabledGroups = getDisabledRuleGroups();
+      const disabledSuffix =
+        disabledGroups.length > 0
+          ? ` Disabled groups: ${disabledGroups.join(', ')}.`
+          : '';
       vscode.window.showInformationMessage(
-        `Loaded ${sorted.length} rules from ${loaded.files.length} rule files.`
+        `Loaded ${sorted.length} rules from ${loaded.files.length} rule files.${disabledSuffix}`
       );
     }
 
@@ -199,4 +271,40 @@ function serializeRange(range: vscode.Range): CompletionCommandArgs['range'] {
     start: { line: range.start.line, character: range.start.character },
     end: { line: range.end.line, character: range.end.character },
   };
+}
+
+function applyRuleGroupSettings(rules: RuleDefinition[]): RuleDefinition[] {
+  const disabledGroups = getDisabledRuleGroups();
+  if (disabledGroups.length === 0) {
+    return rules;
+  }
+
+  return rules.filter((rule) => !isRuleGroupDisabled(rule, disabledGroups));
+}
+
+function getDisabledRuleGroups(): string[] {
+  const config = vscode.workspace.getConfiguration(CONFIG_SECTION);
+  const values = config.get<string[]>(CONFIG_DISABLED_GROUPS, []);
+  return values
+    .map((value) => value.trim().replace(/\\/g, '/').replace(/^\/+|\/+$/g, ''))
+    .filter(Boolean);
+}
+
+function isRuleGroupDisabled(
+  rule: RuleDefinition,
+  disabledGroups: string[]
+): boolean {
+  const candidates = [rule.groupPath, rule.sourcePath].filter(
+    (value): value is string => Boolean(value)
+  );
+
+  return candidates.some((candidate) =>
+    disabledGroups.some(
+      (prefix) => candidate === prefix || candidate.startsWith(`${prefix}/`)
+    )
+  );
+}
+
+function shouldRefreshSuggestForCharacter(character: string): boolean {
+  return SUGGEST_REFRESH_CHARACTERS.has(character);
 }

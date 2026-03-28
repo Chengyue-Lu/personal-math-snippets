@@ -1,15 +1,31 @@
 {
   "name": "personal-math-snippets",
   "displayName": "Personal Math Snippets",
-  "description": "A small VS Code extension prototype for math-aware custom snippets in Markdown and LaTeX.",
-  "version": "0.0.1",
-  "publisher": "lcy20",
+  "description": "Math-aware custom snippets for Markdown and LaTeX, with dynamic matrices, rule groups, and personalizable triggers.",
+  "version": "0.0.2",
+  "publisher": "Nivisomnia",
+  "license": "MIT",
   "engines": {
     "vscode": "^1.95.0"
   },
   "categories": [
-    "Other"
+    "Snippets"
   ],
+  "keywords": [
+    "latex",
+    "markdown",
+    "math",
+    "mathematics",
+    "snippets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nivisomnia/personal-math-snippets.git"
+  },
+  "homepage": "https://github.com/Nivisomnia/personal-math-snippets",
+  "bugs": {
+    "url": "https://github.com/Nivisomnia/personal-math-snippets/issues"
+  },
   "activationEvents": [
     "onLanguage:markdown",
     "onLanguage:latex"
@@ -20,8 +36,29 @@
       {
         "command": "personalMathSnippets.reloadRules",
         "title": "Personal Math Snippets: Reload Rules"
+      },
+      {
+        "command": "personalMathSnippets.openRuleReference",
+        "title": "Personal Math Snippets: Open Rule Reference"
+      },
+      {
+        "command": "personalMathSnippets.openRulesFolder",
+        "title": "Personal Math Snippets: Open Rules Folder"
       }
-    ]
+    ],
+    "configuration": {
+      "title": "Personal Math Snippets",
+      "properties": {
+        "personalMathSnippets.disabledRuleGroups": {
+          "type": "array",
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "Disable built-in rule groups by relative path prefix under `rules/`. Examples: `math/symbols`, `math/symbols/greek`, `latex/environments`, `markdown/wrappers`."
+        }
+      }
+    }
   },
   "scripts": {
     "compile": "tsc -p ./",

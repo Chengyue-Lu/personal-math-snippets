@@ -7,7 +7,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\mathbb" }
+      "expansion": { "type": "snippet", "body": "\\mathbb{$1}$0" }
     },
     {
       "id": "math-cmd-mathbf",
@@ -16,7 +16,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\mathbf" }
+      "expansion": { "type": "snippet", "body": "\\mathbf{$1}$0" }
     },
     {
       "id": "math-cmd-mathcal",
@@ -25,7 +25,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\mathcal" }
+      "expansion": { "type": "snippet", "body": "\\mathcal{$1}$0" }
     },
     {
       "id": "math-cmd-mathfrak",
@@ -34,7 +34,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\mathfrak" }
+      "expansion": { "type": "snippet", "body": "\\mathfrak{$1}$0" }
     },
     {
       "id": "math-cmd-mathrm",
@@ -43,7 +43,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\mathrm" }
+      "expansion": { "type": "snippet", "body": "\\mathrm{$1}$0" }
     },
     {
       "id": "math-cmd-mathsf",
@@ -52,7 +52,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\mathsf" }
+      "expansion": { "type": "snippet", "body": "\\mathsf{$1}$0" }
     },
     {
       "id": "math-cmd-boldsymbol",
@@ -61,7 +61,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\boldsymbol" }
+      "expansion": { "type": "snippet", "body": "\\boldsymbol{$1}$0" }
     },
     {
       "id": "math-cmd-operatorname",
@@ -70,7 +70,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\operatorname" }
+      "expansion": { "type": "snippet", "body": "\\operatorname{$1}$0" }
     },
     {
       "id": "math-cmd-text",
@@ -79,7 +79,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\text" }
+      "expansion": { "type": "snippet", "body": "\\text{$1}$0" }
     },
     {
       "id": "math-cmd-textbf",
@@ -88,7 +88,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\textbf" }
+      "expansion": { "type": "snippet", "body": "\\textbf{$1}$0" }
     },
     {
       "id": "math-cmd-textrm",
@@ -97,7 +97,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\textrm" }
+      "expansion": { "type": "snippet", "body": "\\textrm{$1}$0" }
     },
     {
       "id": "math-cmd-boxed",
@@ -106,7 +106,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\boxed" }
+      "expansion": { "type": "snippet", "body": "\\boxed{$1}$0" }
     },
     {
       "id": "math-cmd-binom",
@@ -115,7 +115,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\binom" }
+      "expansion": { "type": "snippet", "body": "\\binom{$1}{$2}$0" }
     },
     {
       "id": "math-cmd-left",
@@ -196,7 +196,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\overline" }
+      "expansion": { "type": "snippet", "body": "\\overline{$1}$0" }
     },
     {
       "id": "math-cmd-substack",
@@ -205,7 +205,7 @@
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\substack" }
+      "expansion": { "type": "snippet", "body": "\\substack{$1}$0" }
     }
   ]
 }

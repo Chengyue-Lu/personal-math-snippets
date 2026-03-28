@@ -85,14 +85,28 @@
       }
     },
     {
-      "id": "math-font-tt",
-      "description": "mathtt 字体",
+      "id": "math-text-short",
+      "description": "text 文本",
       "trigger": {
         "type": "literal",
         "value": "tt"
       },
       "context": "math",
       "priority": 185,
+      "expansion": {
+        "type": "snippet",
+        "body": "\\text{$1}$0"
+      }
+    },
+    {
+      "id": "math-font-mtt",
+      "description": "mathtt 字体",
+      "trigger": {
+        "type": "literal",
+        "value": "mtt"
+      },
+      "context": "math",
+      "priority": 184,
       "expansion": {
         "type": "snippet",
         "body": "\\mathtt{$1}$0"

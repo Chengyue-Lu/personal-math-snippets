@@ -21,7 +21,7 @@ export function loadRulesFromExtension(extensionPath: string): LoadedRuleSet {
   for (const file of files) {
     const parsed = parseRuleFile(file);
     for (const externalRule of parsed.rules) {
-      rules.push(normalizeRule(externalRule, file));
+      rules.push(normalizeRule(externalRule, file, rulesDir));
     }
   }
 
@@ -66,10 +66,13 @@ function parseRuleFile(filePath: string): ExternalRuleCollection {
 
 function normalizeRule(
   externalRule: ExternalRuleDefinition,
-  filePath: string
+  filePath: string,
+  rulesDir: string
 ): RuleDefinition {
   validateTrigger(externalRule.trigger, filePath, externalRule.id);
   validateExpansion(externalRule.expansion, filePath, externalRule.id);
+  const sourcePath = toPosixPath(path.relative(rulesDir, filePath));
+  const groupPath = sourcePath.replace(/\.json$/i, '');
 
   return {
     id: externalRule.id,
@@ -88,7 +91,13 @@ function normalizeRule(
     priority: externalRule.priority ?? 0,
     languages: externalRule.languages,
     expansion: externalRule.expansion,
+    sourcePath,
+    groupPath,
   };
+}
+
+function toPosixPath(input: string): string {
+  return input.split(path.sep).join('/');
 }
 
 function validateTrigger(

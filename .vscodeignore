@@ -1,5 +1,8 @@
 src/**
 tsconfig.json
 docs/**
+!docs/
+!docs/testing-guide.md
 .git/**
 .vscode/**
+package-lock.json

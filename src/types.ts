@@ -105,6 +105,8 @@ export interface RuleDefinition {
   priority?: number;
   languages?: string[];
   expansion: RuleExpansionDefinition;
+  sourcePath?: string;
+  groupPath?: string;
 }
 
 export interface CompletionCommandArgs {
