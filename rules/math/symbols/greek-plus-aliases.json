@@ -1,0 +1,337 @@
+{
+  "rules": [
+    {
+      "id": "math-plus-alpha",
+      "description": "a+ -> alpha",
+      "trigger": { "type": "literal", "value": "a+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\alpha" }
+    },
+    {
+      "id": "math-plus-beta",
+      "description": "b+ -> beta",
+      "trigger": { "type": "literal", "value": "b+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\beta" }
+    },
+    {
+      "id": "math-plus-gamma",
+      "description": "g+ -> gamma",
+      "trigger": { "type": "literal", "value": "g+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\gamma" }
+    },
+    {
+      "id": "math-plus-delta",
+      "description": "d+ -> delta",
+      "trigger": { "type": "literal", "value": "d+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\delta" }
+    },
+    {
+      "id": "math-plus-epsilon",
+      "description": "e+ -> epsilon",
+      "trigger": { "type": "literal", "value": "e+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\epsilon" }
+    },
+    {
+      "id": "math-plus-varepsilon",
+      "description": "ve+ -> varepsilon",
+      "trigger": { "type": "literal", "value": "ve+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\varepsilon" }
+    },
+    {
+      "id": "math-plus-zeta",
+      "description": "z+ -> zeta",
+      "trigger": { "type": "literal", "value": "z+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\zeta" }
+    },
+    {
+      "id": "math-plus-eta",
+      "description": "h+ -> eta",
+      "trigger": { "type": "literal", "value": "h+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\eta" }
+    },
+    {
+      "id": "math-plus-theta",
+      "description": "q+ -> theta",
+      "trigger": { "type": "literal", "value": "q+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\theta" }
+    },
+    {
+      "id": "math-plus-vartheta",
+      "description": "vq+ -> vartheta",
+      "trigger": { "type": "literal", "value": "vq+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\vartheta" }
+    },
+    {
+      "id": "math-plus-iota",
+      "description": "i+ -> iota",
+      "trigger": { "type": "literal", "value": "i+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\iota" }
+    },
+    {
+      "id": "math-plus-kappa",
+      "description": "k+ -> kappa",
+      "trigger": { "type": "literal", "value": "k+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\kappa" }
+    },
+    {
+      "id": "math-plus-lambda",
+      "description": "l+ -> lambda",
+      "trigger": { "type": "literal", "value": "l+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\lambda" }
+    },
+    {
+      "id": "math-plus-mu",
+      "description": "m+ -> mu",
+      "trigger": { "type": "literal", "value": "m+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\mu" }
+    },
+    {
+      "id": "math-plus-nu",
+      "description": "n+ -> nu",
+      "trigger": { "type": "literal", "value": "n+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\nu" }
+    },
+    {
+      "id": "math-plus-xi",
+      "description": "x+ -> xi",
+      "trigger": { "type": "literal", "value": "x+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\xi" }
+    },
+    {
+      "id": "math-plus-pi",
+      "description": "p+ -> pi",
+      "trigger": { "type": "literal", "value": "p+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\pi" }
+    },
+    {
+      "id": "math-plus-rho",
+      "description": "r+ -> rho",
+      "trigger": { "type": "literal", "value": "r+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\rho" }
+    },
+    {
+      "id": "math-plus-sigma",
+      "description": "s+ -> sigma",
+      "trigger": { "type": "literal", "value": "s+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\sigma" }
+    },
+    {
+      "id": "math-plus-tau",
+      "description": "t+ -> tau",
+      "trigger": { "type": "literal", "value": "t+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\tau" }
+    },
+    {
+      "id": "math-plus-upsilon",
+      "description": "u+ -> upsilon",
+      "trigger": { "type": "literal", "value": "u+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\upsilon" }
+    },
+    {
+      "id": "math-plus-phi",
+      "description": "f+ -> phi",
+      "trigger": { "type": "literal", "value": "f+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\phi" }
+    },
+    {
+      "id": "math-plus-varphi",
+      "description": "vf+ -> varphi",
+      "trigger": { "type": "literal", "value": "vf+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\varphi" }
+    },
+    {
+      "id": "math-plus-chi",
+      "description": "c+ -> chi",
+      "trigger": { "type": "literal", "value": "c+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\chi" }
+    },
+    {
+      "id": "math-plus-psi",
+      "description": "y+ -> psi",
+      "trigger": { "type": "literal", "value": "y+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\psi" }
+    },
+    {
+      "id": "math-plus-omega",
+      "description": "o+ -> omega",
+      "trigger": { "type": "literal", "value": "o+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 30,
+      "expansion": { "type": "snippet", "body": "\\omega" }
+    },
+    {
+      "id": "math-plus-Gamma",
+      "description": "G+ -> Gamma",
+      "trigger": { "type": "literal", "value": "G+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 25,
+      "expansion": { "type": "snippet", "body": "\\Gamma" }
+    },
+    {
+      "id": "math-plus-Delta",
+      "description": "D+ -> Delta",
+      "trigger": { "type": "literal", "value": "D+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 25,
+      "expansion": { "type": "snippet", "body": "\\Delta" }
+    },
+    {
+      "id": "math-plus-Theta",
+      "description": "Q+ -> Theta",
+      "trigger": { "type": "literal", "value": "Q+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 25,
+      "expansion": { "type": "snippet", "body": "\\Theta" }
+    },
+    {
+      "id": "math-plus-Lambda",
+      "description": "L+ -> Lambda",
+      "trigger": { "type": "literal", "value": "L+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 25,
+      "expansion": { "type": "snippet", "body": "\\Lambda" }
+    },
+    {
+      "id": "math-plus-Xi",
+      "description": "X+ -> Xi",
+      "trigger": { "type": "literal", "value": "X+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 25,
+      "expansion": { "type": "snippet", "body": "\\Xi" }
+    },
+    {
+      "id": "math-plus-Pi",
+      "description": "P+ -> Pi",
+      "trigger": { "type": "literal", "value": "P+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 25,
+      "expansion": { "type": "snippet", "body": "\\Pi" }
+    },
+    {
+      "id": "math-plus-Sigma",
+      "description": "S+ -> Sigma",
+      "trigger": { "type": "literal", "value": "S+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 25,
+      "expansion": { "type": "snippet", "body": "\\Sigma" }
+    },
+    {
+      "id": "math-plus-Upsilon",
+      "description": "U+ -> Upsilon",
+      "trigger": { "type": "literal", "value": "U+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 25,
+      "expansion": { "type": "snippet", "body": "\\Upsilon" }
+    },
+    {
+      "id": "math-plus-Phi",
+      "description": "F+ -> Phi",
+      "trigger": { "type": "literal", "value": "F+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 25,
+      "expansion": { "type": "snippet", "body": "\\Phi" }
+    },
+    {
+      "id": "math-plus-Psi",
+      "description": "Y+ -> Psi",
+      "trigger": { "type": "literal", "value": "Y+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 25,
+      "expansion": { "type": "snippet", "body": "\\Psi" }
+    },
+    {
+      "id": "math-plus-Omega",
+      "description": "O+ -> Omega",
+      "trigger": { "type": "literal", "value": "O+" },
+      "context": "math",
+      "inWord": true,
+      "priority": 25,
+      "expansion": { "type": "snippet", "body": "\\Omega" }
+    }
+  ]
+}

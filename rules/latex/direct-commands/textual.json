@@ -258,7 +258,7 @@
       "languages": ["latex"],
       "inWord": true,
       "priority": 35,
-      "expansion": { "type": "snippet", "body": "\\usection" }
+      "expansion": { "type": "snippet", "body": "\\usection{$1}$0" }
     }
   ]
 }

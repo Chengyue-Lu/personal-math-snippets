@@ -2,8 +2,10 @@ src/**
 tsconfig.json
 docs/**
 !docs/
-!docs/testing-guide.md
+!docs/rule-reference.md
 .git/**
 .vscode/**
 package-lock.json
 图标.png
+
+rule-reference.pdf

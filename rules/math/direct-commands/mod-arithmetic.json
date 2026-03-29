@@ -1,0 +1,58 @@
+{
+  "rules": [
+    {
+      "id": "math-cmd-pmod",
+      "description": "直转: \\pmod",
+      "trigger": { "type": "literal", "value": "pmod" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\pmod{$1}$0" }
+    },
+    {
+      "id": "math-cmd-bmod",
+      "description": "直转: \\bmod",
+      "trigger": { "type": "literal", "value": "bmod" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\bmod ${1:b}$0" }
+    },
+    {
+      "id": "math-cmd-mid",
+      "description": "直转: \\mid",
+      "trigger": { "type": "literal", "value": "mid" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\mid" }
+    },
+    {
+      "id": "math-cmd-nmid",
+      "description": "直转: \\nmid",
+      "trigger": { "type": "literal", "value": "nmid" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\nmid" }
+    },
+    {
+      "id": "math-cmd-shortmid",
+      "description": "直转: \\shortmid",
+      "trigger": { "type": "literal", "value": "shortmid" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\shortmid" }
+    },
+    {
+      "id": "math-cmd-nshortmid",
+      "description": "直转: \\nshortmid",
+      "trigger": { "type": "literal", "value": "nshortmid" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\nshortmid" }
+    }
+  ]
+}

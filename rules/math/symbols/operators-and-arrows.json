@@ -3,114 +3,152 @@
     {
       "id": "math-to",
       "description": "to",
-      "trigger": {
-        "type": "literal",
-        "value": "->"
-      },
+      "trigger": { "type": "literal", "value": "->" },
       "context": "math",
       "automatic": true,
       "inWord": true,
       "priority": 210,
-      "expansion": {
-        "type": "snippet",
-        "body": "\\to"
-      }
+      "expansion": { "type": "snippet", "body": "\\to" }
     },
     {
       "id": "math-implies",
       "description": "implies",
-      "trigger": {
-        "type": "literal",
-        "value": "=>"
-      },
+      "trigger": { "type": "literal", "value": "=>" },
       "context": "math",
       "automatic": true,
       "inWord": true,
       "priority": 210,
-      "expansion": {
-        "type": "snippet",
-        "body": "\\implies"
-      }
+      "expansion": { "type": "snippet", "body": "\\implies" }
     },
     {
       "id": "math-mapsto",
       "description": "mapsto",
-      "trigger": {
-        "type": "literal",
-        "value": "!>"
-      },
+      "trigger": { "type": "literal", "value": "!>" },
       "context": "math",
       "automatic": true,
       "inWord": true,
       "priority": 210,
-      "expansion": {
-        "type": "snippet",
-        "body": "\\mapsto"
-      }
+      "expansion": { "type": "snippet", "body": "\\mapsto" }
     },
     {
       "id": "math-forall",
       "description": "forall",
-      "trigger": {
-        "type": "literal",
-        "value": "AA"
-      },
+      "trigger": { "type": "literal", "value": "AA" },
       "context": "math",
       "automatic": true,
       "inWord": true,
       "priority": 200,
-      "expansion": {
-        "type": "snippet",
-        "body": "\\forall"
-      }
+      "expansion": { "type": "snippet", "body": "\\forall" }
     },
     {
       "id": "math-exists",
       "description": "exists",
-      "trigger": {
-        "type": "literal",
-        "value": "EE"
-      },
+      "trigger": { "type": "literal", "value": "EE" },
       "context": "math",
       "automatic": true,
       "inWord": true,
       "priority": 200,
-      "expansion": {
-        "type": "snippet",
-        "body": "\\exists"
-      }
+      "expansion": { "type": "snippet", "body": "\\exists" }
     },
     {
       "id": "math-in",
       "description": "in",
-      "trigger": {
-        "type": "literal",
-        "value": "inn"
-      },
+      "trigger": { "type": "literal", "value": "inn" },
       "context": "math",
       "automatic": true,
       "inWord": true,
       "priority": 190,
-      "expansion": {
-        "type": "snippet",
-        "body": "\\in"
-      }
+      "expansion": { "type": "snippet", "body": "\\in" }
     },
     {
       "id": "math-subseteq",
       "description": "subseteq",
-      "trigger": {
-        "type": "literal",
-        "value": "sse"
-      },
+      "trigger": { "type": "literal", "value": "sse" },
       "context": "math",
       "automatic": true,
       "inWord": true,
       "priority": 190,
-      "expansion": {
-        "type": "snippet",
-        "body": "\\subseteq"
-      }
+      "expansion": { "type": "snippet", "body": "\\subseteq" }
+    },
+    {
+      "id": "math-long-right-arrow-short",
+      "description": "longrightarrow",
+      "trigger": { "type": "literal", "value": "lra" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 185,
+      "expansion": { "type": "snippet", "body": "\\longrightarrow" }
+    },
+    {
+      "id": "math-long-left-arrow-short",
+      "description": "longleftarrow",
+      "trigger": { "type": "literal", "value": "lla" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 185,
+      "expansion": { "type": "snippet", "body": "\\longleftarrow" }
+    },
+    {
+      "id": "math-long-left-right-arrow-short",
+      "description": "longleftrightarrow",
+      "trigger": { "type": "literal", "value": "llra" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 185,
+      "expansion": { "type": "snippet", "body": "\\longleftrightarrow" }
+    },
+    {
+      "id": "math-Long-right-arrow-short",
+      "description": "Longrightarrow",
+      "trigger": { "type": "literal", "value": "Lra" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 185,
+      "expansion": { "type": "snippet", "body": "\\Longrightarrow" }
+    },
+    {
+      "id": "math-Long-left-arrow-short",
+      "description": "Longleftarrow",
+      "trigger": { "type": "literal", "value": "Lla" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 185,
+      "expansion": { "type": "snippet", "body": "\\Longleftarrow" }
+    },
+    {
+      "id": "math-Long-left-right-arrow-short",
+      "description": "Longleftrightarrow",
+      "trigger": { "type": "literal", "value": "LLra" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 185,
+      "expansion": { "type": "snippet", "body": "\\Longleftrightarrow" }
+    },
+    {
+      "id": "math-hook-right-arrow-short",
+      "description": "hookrightarrow",
+      "trigger": { "type": "literal", "value": "hra" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 180,
+      "expansion": { "type": "snippet", "body": "\\hookrightarrow" }
+    },
+    {
+      "id": "math-hook-left-arrow-short",
+      "description": "hookleftarrow",
+      "trigger": { "type": "literal", "value": "hla" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 180,
+      "expansion": { "type": "snippet", "body": "\\hookleftarrow" }
     }
   ]
 }

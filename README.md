@@ -1,75 +1,66 @@
 # Personal Math Snippets
 
-Personal Math Snippets 是一个面向 `Markdown` 和 `LaTeX` 的 VS Code 数学输入扩展。
+Personal Math Snippets is a VS Code extension for math-heavy writing in `Markdown` and `LaTeX`.
 
-它的定位不是从零重新发明一套 snippets 体系，而是在现有主流数学 snippets 使用习惯的基础上做组合、筛选和优化：
+Instead of building a snippet system from scratch, this project consolidates and refines patterns that many users already rely on in existing math-snippet extensions, then adds:
 
-- 吸收常见数学 snippets 插件里高频、顺手的规则设计
-- 统一 `Markdown` 与 `LaTeX` 中的数学输入体验
-- 补上动态矩阵、动态向量、动态根式等更灵活的规则
-- 提供可关闭的规则分组，减少冲突
-- 保留自定义空间，方便继续调整为自己的写作习惯
+- a unified experience across `Markdown` and `LaTeX`
+- math-context-aware triggering
+- dynamic rules such as matrices, vectors, and indexed roots
+- configurable rule groups that can be disabled or forced into automatic expansion
+- an external rule layout that is easy to inspect and customize
 
-## 安装
+## Install
 
-如果你已经拿到了 `.vsix` 安装包：
+If you have a `.vsix` package:
 
-1. 在 VS Code 中执行 `Extensions: Install from VSIX...`
-2. 选择安装包
-3. 安装完成后重载 VS Code
+1. Run `Extensions: Install from VSIX...` in VS Code.
+2. Select the package.
+3. Reload VS Code after installation.
 
-## 功能特点
+## Features
 
-- 数学环境感知：只在合适的上下文中触发数学规则
-- 自动展开与候选栏展开并存
-- 支持 Markdown 和 LaTeX 共用的大部分数学规则
-- 支持动态矩阵、动态向量、动态根式
-- 支持按规则分组关闭内置功能
-- 支持查看完整规则总表与测试说明
+- Supports both automatic expansion and completion-based expansion
+- Restricts math rules to math contexts
+- Supports Markdown math wrappers such as `im`, `dm`, `mk`, and `dmk`
+- Includes symbols, operators, arrows, relations, delimiters, matrices, and theorem-like environments
+- Lets you disable or promote entire built-in rule groups through settings
+- Lets you open the built-in rule folder and the complete rule reference from the command palette
 
-## 使用方式
+## Typical Examples
 
-本扩展主要有两种触发方式：
+- `im`, `dm`: insert inline or display math wrappers
+- `fr`: insert `\frac{...}{...}`
+- `@a`: expand to `\alpha`
+- `alpha`: offer `\alpha` in the suggestion list
+- `bmat4`: generate a `4x4` matrix template
+- `sq3`: generate `\sqrt[3]{...}`
+- `tt`: generate `\text{...}`
+- `sum`, `prod`, `int`, `oint`: insert common large-operator templates
+- `lra`, `llra`: expand to long-arrow forms
 
-- 自动展开：输入完整 trigger 后立即替换
-- 候选栏展开：输入完整 trigger 后从建议列表中确认展开
+## Scope
 
-常见示例：
+- In `Markdown`, math rules only work inside math contexts; wrapper rules can be used in normal text.
+- In `LaTeX`, math rules only work inside math contexts; document, environment, and text-formatting rules work in normal text.
+- Math wrappers `im`, `dm`, `mk`, and `dmk` are available in both Markdown and LaTeX text contexts.
 
-- `im`、`dm`：插入行内/行间数学环境
-- `fr`：插入 `\frac{...}{...}`
-- `@a`：自动展开为 `\alpha`
-- `alpha`：在候选栏中展开为 `\alpha`
-- `bmat4`：生成 `4x4` 矩阵模板
-- `sq3`：生成 `\sqrt[3]{...}`
-- `tt`：生成 `\text{...}`
-- `sum`、`prod`、`int`、`oint`：常用大算子模板
-
-## 作用域
-
-- 在 `Markdown` 中，数学规则只在数学环境内生效；数学包裹器规则可在普通文本中使用
-- 在 `LaTeX` 中，数学规则只在数学环境内生效；文档结构、环境、文本格式规则可在普通文本中使用
-- 数学包裹器 `im` / `dm` / `mk` / `dmk` 同时支持 Markdown 和 LaTeX 文本环境
-
-## 命令
-
-命令面板中可用：
+## Commands
 
 - `Personal Math Snippets: Reload Rules`
 - `Personal Math Snippets: Open Rule Reference`
 - `Personal Math Snippets: Open Rules Folder`
 
-安装完成后，如果想查看完整规则总表与测试说明，直接运行 `Personal Math Snippets: Open Rule Reference` 即可。
+After installation, run `Personal Math Snippets: Open Rule Reference` to view the complete built-in rule index shipped with the extension.
 
-## 设置
-
-支持通过设置按分组关闭内置规则：
+## Settings
 
 - `personalMathSnippets.disabledRuleGroups`
+- `personalMathSnippets.automaticRuleGroups`
 
-这个设置接收一个字符串数组，每一项都是相对 `rules/` 的路径前缀。
+Both settings accept arrays of relative path prefixes under `rules/`.
 
-示例：
+Example:
 
 ```json
 {
@@ -77,10 +68,25 @@ Personal Math Snippets 是一个面向 `Markdown` 和 `LaTeX` 的 VS Code 数学
     "math/symbols",
     "latex/environments",
     "markdown/wrappers"
+  ],
+  "personalMathSnippets.automaticRuleGroups": [
+    "math/direct-commands",
+    "math/analysis/operator-names"
   ]
 }
 ```
 
-## 规则总表
+## Documentation
 
-完整规则总表与测试说明可通过插件命令打开，也包含在扩展包内的 `docs/testing-guide.md` 中。
+- User rule reference: `docs/rule-reference.md`
+- Development notes: `docs/development.md`
+
+## Acknowledgements
+
+This project was shaped by ideas, workflows, and snippet habits inspired by several existing extensions and snippet sets, especially:
+
+- `HyperSnips` by `OrangeX4`
+- `Math Snippets` by `thomanq`
+- JeffersonQin's LaTeX snippet collection and related LaTeX snippet packs
+
+Personal Math Snippets is an independent implementation, but it would not look the way it does without those prior tools and the communities around them.

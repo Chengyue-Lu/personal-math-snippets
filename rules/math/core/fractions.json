@@ -27,7 +27,7 @@
       "priority": 250,
       "expansion": {
         "type": "template",
-        "body": "\\frac{{match:1}}{$1}$0"
+        "body": "\\frac{{bracedmatch:1}}{$1}$0"
       }
     }
   ]

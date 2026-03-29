@@ -17,6 +17,7 @@ const COMMAND_OPEN_RULES_FOLDER = 'personalMathSnippets.openRulesFolder';
 const COMMAND_OPEN_RULE_REFERENCE = 'personalMathSnippets.openRuleReference';
 const CONFIG_SECTION = 'personalMathSnippets';
 const CONFIG_DISABLED_GROUPS = 'disabledRuleGroups';
+const CONFIG_AUTOMATIC_GROUPS = 'automaticRuleGroups';
 const COMPLETION_TRIGGER_CHARACTERS = [
   ...'abcdefghijklmnopqrstuvwxyz',
   ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ',
@@ -39,7 +40,7 @@ export function activate(context: vscode.ExtensionContext): void {
   let rules = loadAndSortRules(context.extensionPath);
   let suggestRefreshHandle: NodeJS.Timeout | undefined;
   const rulesDirectory = path.join(context.extensionPath, 'rules');
-  const ruleReferencePath = path.join(context.extensionPath, 'docs', 'testing-guide.md');
+  const ruleReferencePath = path.join(context.extensionPath, 'docs', 'rule-reference.md');
   const selector: vscode.DocumentSelector = [
     { language: 'markdown', scheme: 'file' },
     { language: 'markdown', scheme: 'untitled' },
@@ -275,16 +276,34 @@ function serializeRange(range: vscode.Range): CompletionCommandArgs['range'] {
 
 function applyRuleGroupSettings(rules: RuleDefinition[]): RuleDefinition[] {
   const disabledGroups = getDisabledRuleGroups();
-  if (disabledGroups.length === 0) {
-    return rules;
+  const automaticGroups = getAutomaticRuleGroups();
+  const visibleRules =
+    disabledGroups.length === 0
+      ? rules
+      : rules.filter((rule) => !isRuleGroupDisabled(rule, disabledGroups));
+
+  if (automaticGroups.length === 0) {
+    return visibleRules;
   }
 
-  return rules.filter((rule) => !isRuleGroupDisabled(rule, disabledGroups));
+  return visibleRules.map((rule) =>
+    isRuleGroupAutomatic(rule, automaticGroups)
+      ? { ...rule, automatic: true }
+      : rule
+  );
 }
 
 function getDisabledRuleGroups(): string[] {
+  return getNormalizedGroupSetting(CONFIG_DISABLED_GROUPS);
+}
+
+function getAutomaticRuleGroups(): string[] {
+  return getNormalizedGroupSetting(CONFIG_AUTOMATIC_GROUPS);
+}
+
+function getNormalizedGroupSetting(settingName: string): string[] {
   const config = vscode.workspace.getConfiguration(CONFIG_SECTION);
-  const values = config.get<string[]>(CONFIG_DISABLED_GROUPS, []);
+  const values = config.get<string[]>(settingName, []);
   return values
     .map((value) => value.trim().replace(/\\/g, '/').replace(/^\/+|\/+$/g, ''))
     .filter(Boolean);
@@ -300,6 +319,21 @@ function isRuleGroupDisabled(
 
   return candidates.some((candidate) =>
     disabledGroups.some(
+      (prefix) => candidate === prefix || candidate.startsWith(`${prefix}/`)
+    )
+  );
+}
+
+function isRuleGroupAutomatic(
+  rule: RuleDefinition,
+  automaticGroups: string[]
+): boolean {
+  const candidates = [rule.groupPath, rule.sourcePath].filter(
+    (value): value is string => Boolean(value)
+  );
+
+  return candidates.some((candidate) =>
+    automaticGroups.some(
       (prefix) => candidate === prefix || candidate.startsWith(`${prefix}/`)
     )
   );

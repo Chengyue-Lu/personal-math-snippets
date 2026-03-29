@@ -55,7 +55,7 @@
       "priority": 200,
       "expansion": {
         "type": "snippet",
-        "body": "\\| $1 \\|$0"
+        "body": "\\lVert $1 \\rVert$0"
       }
     }
   ]

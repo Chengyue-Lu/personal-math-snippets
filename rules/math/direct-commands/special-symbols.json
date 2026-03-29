@@ -1,0 +1,220 @@
+{
+  "rules": [
+    {
+      "id": "math-cmd-amalg",
+      "description": "直转: \\amalg",
+      "trigger": { "type": "literal", "value": "amalg" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\amalg" }
+    },
+    {
+      "id": "math-cmd-ddagger",
+      "description": "直转: \\ddagger",
+      "trigger": { "type": "literal", "value": "ddagger" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\ddagger" }
+    },
+    {
+      "id": "math-cmd-smile",
+      "description": "直转: \\smile",
+      "trigger": { "type": "literal", "value": "smile" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\smile" }
+    },
+    {
+      "id": "math-cmd-frown",
+      "description": "直转: \\frown",
+      "trigger": { "type": "literal", "value": "frown" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\frown" }
+    },
+    {
+      "id": "math-cmd-wr",
+      "description": "直转: \\wr",
+      "trigger": { "type": "literal", "value": "wr" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\wr" }
+    },
+    {
+      "id": "math-cmd-triangleleft",
+      "description": "直转: \\triangleleft",
+      "trigger": { "type": "literal", "value": "triangleleft" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\triangleleft" }
+    },
+    {
+      "id": "math-cmd-triangleright",
+      "description": "直转: \\triangleright",
+      "trigger": { "type": "literal", "value": "triangleright" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\triangleright" }
+    },
+    {
+      "id": "math-cmd-diamondsuit",
+      "description": "直转: \\diamondsuit",
+      "trigger": { "type": "literal", "value": "diamondsuit" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\diamondsuit" }
+    },
+    {
+      "id": "math-cmd-heartsuit",
+      "description": "直转: \\heartsuit",
+      "trigger": { "type": "literal", "value": "heartsuit" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\heartsuit" }
+    },
+    {
+      "id": "math-cmd-clubsuit",
+      "description": "直转: \\clubsuit",
+      "trigger": { "type": "literal", "value": "clubsuit" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\clubsuit" }
+    },
+    {
+      "id": "math-cmd-spadesuit",
+      "description": "直转: \\spadesuit",
+      "trigger": { "type": "literal", "value": "spadesuit" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\spadesuit" }
+    },
+    {
+      "id": "math-cmd-Game",
+      "description": "直转: \\Game",
+      "trigger": { "type": "literal", "value": "Game" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\Game" }
+    },
+    {
+      "id": "math-cmd-flat",
+      "description": "直转: \\flat",
+      "trigger": { "type": "literal", "value": "flat" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\flat" }
+    },
+    {
+      "id": "math-cmd-natural",
+      "description": "直转: \\natural",
+      "trigger": { "type": "literal", "value": "natural" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\natural" }
+    },
+    {
+      "id": "math-cmd-sharp",
+      "description": "直转: \\sharp",
+      "trigger": { "type": "literal", "value": "sharp" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\sharp" }
+    },
+    {
+      "id": "math-cmd-pm",
+      "description": "直转: \\pm",
+      "trigger": { "type": "literal", "value": "pm" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\pm" }
+    },
+    {
+      "id": "math-cmd-mp",
+      "description": "直转: \\mp",
+      "trigger": { "type": "literal", "value": "mp" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\mp" }
+    },
+    {
+      "id": "math-cmd-div",
+      "description": "直转: \\div",
+      "trigger": { "type": "literal", "value": "div" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\div" }
+    },
+    {
+      "id": "math-cmd-divideontimes",
+      "description": "直转: \\divideontimes",
+      "trigger": { "type": "literal", "value": "divideontimes" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\divideontimes" }
+    },
+    {
+      "id": "math-cmd-backslash",
+      "description": "直转: \\backslash",
+      "trigger": { "type": "literal", "value": "backslash" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\backslash" }
+    },
+    {
+      "id": "math-cmd-ast",
+      "description": "直转: \\ast",
+      "trigger": { "type": "literal", "value": "ast" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\ast" }
+    },
+    {
+      "id": "math-cmd-star",
+      "description": "直转: \\star",
+      "trigger": { "type": "literal", "value": "star" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\star" }
+    },
+    {
+      "id": "math-cmd-bullet",
+      "description": "直转: \\bullet",
+      "trigger": { "type": "literal", "value": "bullet" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\bullet" }
+    },
+    {
+      "id": "math-cmd-surd",
+      "description": "直转: \\surd",
+      "trigger": { "type": "literal", "value": "surd" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\surd" }
+    }
+  ]
+}

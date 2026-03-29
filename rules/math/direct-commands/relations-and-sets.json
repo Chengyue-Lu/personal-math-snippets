@@ -19,6 +19,15 @@
       "expansion": { "type": "snippet", "body": "\\exists" }
     },
     {
+      "id": "math-cmd-nexists",
+      "description": "直转: \\nexists",
+      "trigger": { "type": "literal", "value": "nexists" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\nexists" }
+    },
+    {
       "id": "math-cmd-in",
       "description": "直转: \\in",
       "trigger": { "type": "literal", "value": "in" },
@@ -26,6 +35,15 @@
       "inWord": true,
       "priority": 40,
       "expansion": { "type": "snippet", "body": "\\in" }
+    },
+    {
+      "id": "math-cmd-ni",
+      "description": "直转: \\ni",
+      "trigger": { "type": "literal", "value": "ni" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\ni" }
     },
     {
       "id": "math-cmd-notin",
@@ -37,6 +55,42 @@
       "expansion": { "type": "snippet", "body": "\\notin" }
     },
     {
+      "id": "math-cmd-emptyset",
+      "description": "直转: \\emptyset",
+      "trigger": { "type": "literal", "value": "emptyset" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\emptyset" }
+    },
+    {
+      "id": "math-cmd-varnothing",
+      "description": "直转: \\varnothing",
+      "trigger": { "type": "literal", "value": "varnothing" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\varnothing" }
+    },
+    {
+      "id": "math-cmd-subset",
+      "description": "直转: \\subset",
+      "trigger": { "type": "literal", "value": "subset" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\subset" }
+    },
+    {
+      "id": "math-cmd-supset",
+      "description": "直转: \\supset",
+      "trigger": { "type": "literal", "value": "supset" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\supset" }
+    },
+    {
       "id": "math-cmd-subseteq",
       "description": "直转: \\subseteq",
       "trigger": { "type": "literal", "value": "subseteq" },
@@ -44,6 +98,33 @@
       "inWord": true,
       "priority": 40,
       "expansion": { "type": "snippet", "body": "\\subseteq" }
+    },
+    {
+      "id": "math-cmd-supseteq",
+      "description": "直转: \\supseteq",
+      "trigger": { "type": "literal", "value": "supseteq" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\supseteq" }
+    },
+    {
+      "id": "math-cmd-subsetneq",
+      "description": "直转: \\subsetneq",
+      "trigger": { "type": "literal", "value": "subsetneq" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\subsetneq" }
+    },
+    {
+      "id": "math-cmd-supsetneq",
+      "description": "直转: \\supsetneq",
+      "trigger": { "type": "literal", "value": "supsetneq" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\supsetneq" }
     },
     {
       "id": "math-cmd-cap",
@@ -82,6 +163,123 @@
       "expansion": { "type": "snippet", "body": "\\bigcup" }
     },
     {
+      "id": "math-cmd-setminus",
+      "description": "直转: \\setminus",
+      "trigger": { "type": "literal", "value": "setminus" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\setminus" }
+    },
+    {
+      "id": "math-cmd-smallsetminus",
+      "description": "直转: \\smallsetminus",
+      "trigger": { "type": "literal", "value": "smallsetminus" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\smallsetminus" }
+    },
+    {
+      "id": "math-cmd-land",
+      "description": "直转: \\land",
+      "trigger": { "type": "literal", "value": "land" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\land" }
+    },
+    {
+      "id": "math-cmd-lor",
+      "description": "直转: \\lor",
+      "trigger": { "type": "literal", "value": "lor" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\lor" }
+    },
+    {
+      "id": "math-cmd-wedge",
+      "description": "直转: \\wedge",
+      "trigger": { "type": "literal", "value": "wedge" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\wedge" }
+    },
+    {
+      "id": "math-cmd-vee",
+      "description": "直转: \\vee",
+      "trigger": { "type": "literal", "value": "vee" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\vee" }
+    },
+    {
+      "id": "math-cmd-neg",
+      "description": "直转: \\neg",
+      "trigger": { "type": "literal", "value": "neg" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\neg" }
+    },
+    {
+      "id": "math-cmd-lnot",
+      "description": "直转: \\lnot",
+      "trigger": { "type": "literal", "value": "lnot" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\lnot" }
+    },
+    {
+      "id": "math-cmd-therefore",
+      "description": "直转: \\therefore",
+      "trigger": { "type": "literal", "value": "therefore" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\therefore" }
+    },
+    {
+      "id": "math-cmd-because",
+      "description": "直转: \\because",
+      "trigger": { "type": "literal", "value": "because" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\because" }
+    },
+    {
+      "id": "math-cmd-vdash",
+      "description": "直转: \\vdash",
+      "trigger": { "type": "literal", "value": "vdash" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\vdash" }
+    },
+    {
+      "id": "math-cmd-dashv",
+      "description": "直转: \\dashv",
+      "trigger": { "type": "literal", "value": "dashv" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\dashv" }
+    },
+    {
+      "id": "math-cmd-models",
+      "description": "直转: \\models",
+      "trigger": { "type": "literal", "value": "models" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\models" }
+    },
+    {
       "id": "math-cmd-cong",
       "description": "直转: \\cong",
       "trigger": { "type": "literal", "value": "cong" },
@@ -91,76 +289,67 @@
       "expansion": { "type": "snippet", "body": "\\cong" }
     },
     {
-      "id": "math-cmd-rightarrow",
-      "description": "直转: \\rightarrow",
-      "trigger": { "type": "literal", "value": "rightarrow" },
+      "id": "math-cmd-equiv",
+      "description": "直转: \\equiv",
+      "trigger": { "type": "literal", "value": "equiv" },
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\rightarrow" }
+      "expansion": { "type": "snippet", "body": "\\equiv" }
     },
     {
-      "id": "math-cmd-Rightarrow",
-      "description": "直转: \\Rightarrow",
-      "trigger": { "type": "literal", "value": "Rightarrow" },
+      "id": "math-cmd-simeq",
+      "description": "直转: \\simeq",
+      "trigger": { "type": "literal", "value": "simeq" },
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\Rightarrow" }
+      "expansion": { "type": "snippet", "body": "\\simeq" }
     },
     {
-      "id": "math-cmd-Leftrightarrow",
-      "description": "直转: \\Leftrightarrow",
-      "trigger": { "type": "literal", "value": "Leftrightarrow" },
+      "id": "math-cmd-approx",
+      "description": "直转: \\approx",
+      "trigger": { "type": "literal", "value": "approx" },
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\Leftrightarrow" }
+      "expansion": { "type": "snippet", "body": "\\approx" }
     },
     {
-      "id": "math-cmd-Longleftrightarrow",
-      "description": "直转: \\Longleftrightarrow",
-      "trigger": { "type": "literal", "value": "Longleftrightarrow" },
+      "id": "math-cmd-sim",
+      "description": "直转: \\sim",
+      "trigger": { "type": "literal", "value": "sim" },
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\Longleftrightarrow" }
+      "expansion": { "type": "snippet", "body": "\\sim" }
     },
     {
-      "id": "math-cmd-xrightarrow",
-      "description": "直转: \\xrightarrow",
-      "trigger": { "type": "literal", "value": "xrightarrow" },
+      "id": "math-cmd-propto",
+      "description": "直转: \\propto",
+      "trigger": { "type": "literal", "value": "propto" },
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\xrightarrow" }
+      "expansion": { "type": "snippet", "body": "\\propto" }
     },
     {
-      "id": "math-cmd-downarrow",
-      "description": "直转: \\downarrow",
-      "trigger": { "type": "literal", "value": "downarrow" },
+      "id": "math-cmd-asymp",
+      "description": "直转: \\asymp",
+      "trigger": { "type": "literal", "value": "asymp" },
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\downarrow" }
+      "expansion": { "type": "snippet", "body": "\\asymp" }
     },
     {
-      "id": "math-cmd-mapsto",
-      "description": "直转: \\mapsto",
-      "trigger": { "type": "literal", "value": "mapsto" },
+      "id": "math-cmd-doteq",
+      "description": "直转: \\doteq",
+      "trigger": { "type": "literal", "value": "doteq" },
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\mapsto" }
-    },
-    {
-      "id": "math-cmd-to",
-      "description": "直转: \\to",
-      "trigger": { "type": "literal", "value": "to" },
-      "context": "math",
-      "inWord": true,
-      "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\to" }
+      "expansion": { "type": "snippet", "body": "\\doteq" }
     },
     {
       "id": "math-cmd-ne",
@@ -208,6 +397,33 @@
       "expansion": { "type": "snippet", "body": "\\leq" }
     },
     {
+      "id": "math-cmd-geqslant",
+      "description": "直转: \\geqslant",
+      "trigger": { "type": "literal", "value": "geqslant" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\geqslant" }
+    },
+    {
+      "id": "math-cmd-leqslant",
+      "description": "直转: \\leqslant",
+      "trigger": { "type": "literal", "value": "leqslant" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\leqslant" }
+    },
+    {
+      "id": "math-cmd-gg",
+      "description": "直转: \\gg",
+      "trigger": { "type": "literal", "value": "gg" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\gg" }
+    },
+    {
       "id": "math-cmd-ll",
       "description": "直转: \\ll",
       "trigger": { "type": "literal", "value": "ll" },
@@ -217,13 +433,391 @@
       "expansion": { "type": "snippet", "body": "\\ll" }
     },
     {
-      "id": "math-cmd-nleq",
-      "description": "直转: \\nleq",
-      "trigger": { "type": "literal", "value": "nleq" },
+      "id": "math-cmd-prec",
+      "description": "直转: \\prec",
+      "trigger": { "type": "literal", "value": "prec" },
       "context": "math",
       "inWord": true,
       "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\nleq" }
+      "expansion": { "type": "snippet", "body": "\\prec" }
+    },
+    {
+      "id": "math-cmd-succ",
+      "description": "直转: \\succ",
+      "trigger": { "type": "literal", "value": "succ" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\succ" }
+    },
+    {
+      "id": "math-cmd-preceq",
+      "description": "直转: \\preceq",
+      "trigger": { "type": "literal", "value": "preceq" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\preceq" }
+    },
+    {
+      "id": "math-cmd-succeq",
+      "description": "直转: \\succeq",
+      "trigger": { "type": "literal", "value": "succeq" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\succeq" }
+    },
+    {
+      "id": "math-cmd-parallel",
+      "description": "直转: \\parallel",
+      "trigger": { "type": "literal", "value": "parallel" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\parallel" }
+    },
+    {
+      "id": "math-cmd-nparallel",
+      "description": "直转: \\nparallel",
+      "trigger": { "type": "literal", "value": "nparallel" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\nparallel" }
+    },
+    {
+      "id": "math-cmd-bot",
+      "description": "直转: \\bot",
+      "trigger": { "type": "literal", "value": "bot" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\bot" }
+    },
+    {
+      "id": "math-cmd-top",
+      "description": "直转: \\top",
+      "trigger": { "type": "literal", "value": "top" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\top" }
+    },
+    {
+      "id": "math-cmd-perp",
+      "description": "直转: \\perp",
+      "trigger": { "type": "literal", "value": "perp" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\perp" }
+    },
+    {
+      "id": "math-cmd-leftarrow",
+      "description": "直转: \\leftarrow",
+      "trigger": { "type": "literal", "value": "leftarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\leftarrow" }
+    },
+    {
+      "id": "math-cmd-rightarrow",
+      "description": "直转: \\rightarrow",
+      "trigger": { "type": "literal", "value": "rightarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\rightarrow" }
+    },
+    {
+      "id": "math-cmd-leftrightarrow",
+      "description": "直转: \\leftrightarrow",
+      "trigger": { "type": "literal", "value": "leftrightarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\leftrightarrow" }
+    },
+    {
+      "id": "math-cmd-longleftarrow",
+      "description": "直转: \\longleftarrow",
+      "trigger": { "type": "literal", "value": "longleftarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\longleftarrow" }
+    },
+    {
+      "id": "math-cmd-longrightarrow",
+      "description": "直转: \\longrightarrow",
+      "trigger": { "type": "literal", "value": "longrightarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\longrightarrow" }
+    },
+    {
+      "id": "math-cmd-longleftrightarrow",
+      "description": "直转: \\longleftrightarrow",
+      "trigger": { "type": "literal", "value": "longleftrightarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\longleftrightarrow" }
+    },
+    {
+      "id": "math-cmd-Leftarrow",
+      "description": "直转: \\Leftarrow",
+      "trigger": { "type": "literal", "value": "Leftarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\Leftarrow" }
+    },
+    {
+      "id": "math-cmd-Rightarrow",
+      "description": "直转: \\Rightarrow",
+      "trigger": { "type": "literal", "value": "Rightarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\Rightarrow" }
+    },
+    {
+      "id": "math-cmd-Leftrightarrow",
+      "description": "直转: \\Leftrightarrow",
+      "trigger": { "type": "literal", "value": "Leftrightarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\Leftrightarrow" }
+    },
+    {
+      "id": "math-cmd-Longleftarrow",
+      "description": "直转: \\Longleftarrow",
+      "trigger": { "type": "literal", "value": "Longleftarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\Longleftarrow" }
+    },
+    {
+      "id": "math-cmd-Longrightarrow",
+      "description": "直转: \\Longrightarrow",
+      "trigger": { "type": "literal", "value": "Longrightarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\Longrightarrow" }
+    },
+    {
+      "id": "math-cmd-Longleftrightarrow",
+      "description": "直转: \\Longleftrightarrow",
+      "trigger": { "type": "literal", "value": "Longleftrightarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\Longleftrightarrow" }
+    },
+    {
+      "id": "math-cmd-uparrow",
+      "description": "直转: \\uparrow",
+      "trigger": { "type": "literal", "value": "uparrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\uparrow" }
+    },
+    {
+      "id": "math-cmd-downarrow",
+      "description": "直转: \\downarrow",
+      "trigger": { "type": "literal", "value": "downarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\downarrow" }
+    },
+    {
+      "id": "math-cmd-updownarrow",
+      "description": "直转: \\updownarrow",
+      "trigger": { "type": "literal", "value": "updownarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\updownarrow" }
+    },
+    {
+      "id": "math-cmd-Uparrow",
+      "description": "直转: \\Uparrow",
+      "trigger": { "type": "literal", "value": "Uparrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\Uparrow" }
+    },
+    {
+      "id": "math-cmd-Downarrow",
+      "description": "直转: \\Downarrow",
+      "trigger": { "type": "literal", "value": "Downarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\Downarrow" }
+    },
+    {
+      "id": "math-cmd-Updownarrow",
+      "description": "直转: \\Updownarrow",
+      "trigger": { "type": "literal", "value": "Updownarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\Updownarrow" }
+    },
+    {
+      "id": "math-cmd-hookleftarrow",
+      "description": "直转: \\hookleftarrow",
+      "trigger": { "type": "literal", "value": "hookleftarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\hookleftarrow" }
+    },
+    {
+      "id": "math-cmd-hookrightarrow",
+      "description": "直转: \\hookrightarrow",
+      "trigger": { "type": "literal", "value": "hookrightarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\hookrightarrow" }
+    },
+    {
+      "id": "math-cmd-twoheadleftarrow",
+      "description": "直转: \\twoheadleftarrow",
+      "trigger": { "type": "literal", "value": "twoheadleftarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\twoheadleftarrow" }
+    },
+    {
+      "id": "math-cmd-twoheadrightarrow",
+      "description": "直转: \\twoheadrightarrow",
+      "trigger": { "type": "literal", "value": "twoheadrightarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\twoheadrightarrow" }
+    },
+    {
+      "id": "math-cmd-leftharpoonup",
+      "description": "直转: \\leftharpoonup",
+      "trigger": { "type": "literal", "value": "leftharpoonup" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\leftharpoonup" }
+    },
+    {
+      "id": "math-cmd-leftharpoondown",
+      "description": "直转: \\leftharpoondown",
+      "trigger": { "type": "literal", "value": "leftharpoondown" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\leftharpoondown" }
+    },
+    {
+      "id": "math-cmd-rightharpoonup",
+      "description": "直转: \\rightharpoonup",
+      "trigger": { "type": "literal", "value": "rightharpoonup" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\rightharpoonup" }
+    },
+    {
+      "id": "math-cmd-rightharpoondown",
+      "description": "直转: \\rightharpoondown",
+      "trigger": { "type": "literal", "value": "rightharpoondown" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\rightharpoondown" }
+    },
+    {
+      "id": "math-cmd-rightleftharpoons",
+      "description": "直转: \\rightleftharpoons",
+      "trigger": { "type": "literal", "value": "rightleftharpoons" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\rightleftharpoons" }
+    },
+    {
+      "id": "math-cmd-leftrightharpoons",
+      "description": "直转: \\leftrightharpoons",
+      "trigger": { "type": "literal", "value": "leftrightharpoons" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\leftrightharpoons" }
+    },
+    {
+      "id": "math-cmd-mapsto",
+      "description": "直转: \\mapsto",
+      "trigger": { "type": "literal", "value": "mapsto" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\mapsto" }
+    },
+    {
+      "id": "math-cmd-longmapsto",
+      "description": "直转: \\longmapsto",
+      "trigger": { "type": "literal", "value": "longmapsto" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\longmapsto" }
+    },
+    {
+      "id": "math-cmd-to",
+      "description": "直转: \\to",
+      "trigger": { "type": "literal", "value": "to" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\to" }
+    },
+    {
+      "id": "math-cmd-gets",
+      "description": "直转: \\gets",
+      "trigger": { "type": "literal", "value": "gets" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\gets" }
+    },
+    {
+      "id": "math-cmd-xleftarrow",
+      "description": "直转: \\xleftarrow",
+      "trigger": { "type": "literal", "value": "xleftarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\xleftarrow{$1}$0" }
+    },
+    {
+      "id": "math-cmd-xrightarrow",
+      "description": "直转: \\xrightarrow",
+      "trigger": { "type": "literal", "value": "xrightarrow" },
+      "context": "math",
+      "inWord": true,
+      "priority": 40,
+      "expansion": { "type": "snippet", "body": "\\xrightarrow{$1}$0" }
     },
     {
       "id": "math-cmd-infty",
@@ -242,15 +836,6 @@
       "inWord": true,
       "priority": 40,
       "expansion": { "type": "snippet", "body": "\\partial" }
-    },
-    {
-      "id": "math-cmd-top",
-      "description": "直转: \\top",
-      "trigger": { "type": "literal", "value": "top" },
-      "context": "math",
-      "inWord": true,
-      "priority": 40,
-      "expansion": { "type": "snippet", "body": "\\top" }
     },
     {
       "id": "math-cmd-times",
