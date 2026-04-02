@@ -6,16 +6,19 @@ This document lists the built-in rules in file order under `rules/`.
 | --- | ---: |
 | `rules/latex/direct-commands/textual.json` | 26 |
 | `rules/latex/document/sectioning.json` | 3 |
-| `rules/latex/document/text-formatting.json` | 5 |
+| `rules/latex/document/text-formatting.json` | 3 |
 | `rules/latex/environments/boxes.json` | 1 |
 | `rules/latex/environments/lists.json` | 3 |
 | `rules/latex/theorem-like/basic.json` | 6 |
 | `rules/markdown/wrappers/math.json` | 4 |
+| `rules/math/analysis/advanced-operator-names.json` | 10 |
 | `rules/math/analysis/derivatives.json` | 4 |
 | `rules/math/analysis/integrals.json` | 9 |
 | `rules/math/analysis/operator-names.json` | 27 |
+| `rules/math/analysis/vector-calculus.json` | 5 |
 | `rules/math/core/auto-scripts.json` | 2 |
 | `rules/math/core/fractions.json` | 2 |
+| `rules/math/core/paired-delimiters.json` | 5 |
 | `rules/math/core/powers.json` | 2 |
 | `rules/math/core/roots-and-delimiters.json` | 4 |
 | `rules/math/core/subscripts.json` | 1 |
@@ -29,7 +32,7 @@ This document lists the built-in rules in file order under `rules/`.
 | `rules/math/fonts/basic.json` | 10 |
 | `rules/math/linear-algebra/matrices.json` | 5 |
 | `rules/math/structured/alignment.json` | 2 |
-| `rules/math/symbols/blackboard.json` | 1 |
+| `rules/math/symbols/advanced-decorations.json` | 7 |
 | `rules/math/symbols/comparisons.json` | 6 |
 | `rules/math/symbols/decorations.json` | 11 |
 | `rules/math/symbols/dots.json` | 6 |
@@ -37,90 +40,104 @@ This document lists the built-in rules in file order under `rules/`.
 | `rules/math/symbols/greek-plus-aliases.json` | 37 |
 | `rules/math/symbols/greek.json` | 37 |
 | `rules/math/symbols/note-derived.json` | 5 |
+| `rules/math/symbols/number-sets.json` | 8 |
 | `rules/math/symbols/operators-and-arrows.json` | 15 |
 
 ## `rules/latex/direct-commands/textual.json`
 
 | ID | Trigger | Expansion | Context | Mode | Priority | Languages |
 | --- | --- | --- | --- | --- | ---: | --- |
-| `latex-cmd-section` | `section` | `\section{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-subsection` | `subsection` | `\subsection{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-subsubsection` | `subsubsection` | `\subsubsection{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-paragraph` | `paragraph` | `\paragraph{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-begin` | `begin` | `\begin{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-end` | `end` | `\end{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-includegraphics` | `includegraphics` | `\includegraphics{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-caption` | `caption` | `\caption{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-label` | `label` | `\label{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-ref` | `ref` | `\ref{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-usepackage` | `usepackage` | `\usepackage{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-documentclass` | `documentclass` | `\documentclass{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-maketitle` | `maketitle` | `\maketitle` | text | completion | 35 | `latex` |
-| `latex-cmd-tableofcontents` | `tableofcontents` | `\tableofcontents` | text | completion | 35 | `latex` |
-| `latex-cmd-newpage` | `newpage` | `\newpage` | text | completion | 35 | `latex` |
-| `latex-cmd-centering` | `centering` | `\centering` | text | completion | 35 | `latex` |
-| `latex-cmd-vspace` | `vspace` | `\vspace{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-hline` | `hline` | `\hline` | text | completion | 35 | `latex` |
-| `latex-cmd-setcounter` | `setcounter` | `\setcounter{$1}{$2}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-author` | `author` | `\author{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-title` | `title` | `\title{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-date` | `date` | `\date{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-institute` | `institute` | `\institute{$1}$0` | text | completion | 35 | `latex` |
-| `latex-cmd-zhtoday` | `zhtoday` | `\zhtoday` | text | completion | 35 | `latex` |
-| `latex-cmd-tcblower` | `tcblower` | `\tcblower` | text | completion | 35 | `latex` |
-| `latex-cmd-usection` | `usection` | `\usection{$1}$0` | text | completion | 35 | `latex` |
+| `latex-cmd-section` | `section` | `\section{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-subsection` | `subsection` | `\subsection{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-subsubsection` | `subsubsection` | `\subsubsection{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-paragraph` | `paragraph` | `\paragraph{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-begin` | `begin` | `\begin{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-end` | `end` | `\end{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-includegraphics` | `includegraphics` | `\includegraphics{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-caption` | `caption` | `\caption{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-label` | `label` | `\label{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-ref` | `ref` | `\ref{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-usepackage` | `usepackage` | `\usepackage{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-documentclass` | `documentclass` | `\documentclass{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-maketitle` | `maketitle` | `\maketitle` | text | completion | 35 | latex |
+| `latex-cmd-tableofcontents` | `tableofcontents` | `\tableofcontents` | text | completion | 35 | latex |
+| `latex-cmd-newpage` | `newpage` | `\newpage` | text | completion | 35 | latex |
+| `latex-cmd-centering` | `centering` | `\centering` | text | completion | 35 | latex |
+| `latex-cmd-vspace` | `vspace` | `\vspace{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-hline` | `hline` | `\hline` | text | completion | 35 | latex |
+| `latex-cmd-setcounter` | `setcounter` | `\setcounter{$1}{$2}$0` | text | completion | 35 | latex |
+| `latex-cmd-author` | `author` | `\author{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-title` | `title` | `\title{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-date` | `date` | `\date{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-institute` | `institute` | `\institute{$1}$0` | text | completion | 35 | latex |
+| `latex-cmd-zhtoday` | `zhtoday` | `\zhtoday` | text | completion | 35 | latex |
+| `latex-cmd-tcblower` | `tcblower` | `\tcblower` | text | completion | 35 | latex |
+| `latex-cmd-usection` | `usection` | `\usection{$1}$0` | text | completion | 35 | latex |
 
 ## `rules/latex/document/sectioning.json`
 
 | ID | Trigger | Expansion | Context | Mode | Priority | Languages |
 | --- | --- | --- | --- | --- | ---: | --- |
-| `latex-section` | `sec` | `\section{$1}<br>$0` | text | completion | 220 | `latex` |
-| `latex-subsection` | `subsec` | `\subsection{$1}<br>$0` | text | completion | 210 | `latex` |
-| `latex-paragraph` | `para` | `\paragraph{$1} $0` | text | completion | 200 | `latex` |
+| `latex-section` | `sec` | `\section{$1}<br>$0` | text | completion | 220 | latex |
+| `latex-subsection` | `subsec` | `\subsection{$1}<br>$0` | text | completion | 210 | latex |
+| `latex-paragraph` | `para` | `\paragraph{$1} $0` | text | completion | 200 | latex |
 
 ## `rules/latex/document/text-formatting.json`
 
 | ID | Trigger | Expansion | Context | Mode | Priority | Languages |
 | --- | --- | --- | --- | --- | ---: | --- |
-| `latex-textbf` | `tbf` | `\textbf{$1}$0` | text | completion | 180 | `latex` |
-| `latex-mathrm` | `rm` | `\mathrm{$1}$0` | text | completion | 160 | `latex` |
-| `latex-boldsymbol` | `bos` | `\boldsymbol{$1}$0` | text | completion | 160 | `latex` |
-| `latex-quad` | `quad` | `\quad $0` | text | completion | 150 | `latex` |
-| `latex-qquad` | `qquad` | `\qquad $0` | text | completion | 150 | `latex` |
+| `latex-textbf` | `tbf` | `\textbf{$1}$0` | any | completion | 180 | markdown, latex |
+| `latex-quad` | `quad` | `\quad $0` | any | completion | 150 | markdown, latex |
+| `latex-qquad` | `qquad` | `\qquad $0` | any | completion | 150 | markdown, latex |
 
 ## `rules/latex/environments/boxes.json`
 
 | ID | Trigger | Expansion | Context | Mode | Priority | Languages |
 | --- | --- | --- | --- | --- | ---: | --- |
-| `latex-tcolorbox` | `tcbox` | `\begin{tcolorbox}[colback=${1:white}!5!white,colframe=${2:black}!75!black,title=${3:Title}]<br> $0<br>\end{tcolorbox}` | text | completion | 190 | `latex` |
+| `latex-tcolorbox` | `tcbox` | `\begin{tcolorbox}[colback=${1:white}!5!white,colframe=${2:black}!75!black,title=${3:Title}]<br>	$0<br>\end{tcolorbox}` | text | completion | 190 | latex |
 
 ## `rules/latex/environments/lists.json`
 
 | ID | Trigger | Expansion | Context | Mode | Priority | Languages |
 | --- | --- | --- | --- | --- | ---: | --- |
-| `latex-itemize` | `item` | `\begin{itemize}<br> \item $1<br>\end{itemize}$0` | text | completion | 220 | `latex` |
-| `latex-enumerate` | `enum` | `\begin{enumerate}<br> \item $1<br>\end{enumerate}$0` | text | completion | 220 | `latex` |
-| `latex-begin-end` | `beg` | `\begin{$1}<br> $2<br>\end{$1}$0` | text | completion | 180 | `latex` |
+| `latex-itemize` | `item` | `\begin{itemize}<br>	\item $1<br>\end{itemize}$0` | text | completion | 220 | latex |
+| `latex-enumerate` | `enum` | `\begin{enumerate}<br>	\item $1<br>\end{enumerate}$0` | text | completion | 220 | latex |
+| `latex-begin-end` | `beg` | `\begin{$1}<br>	$2<br>\end{$1}$0` | text | completion | 180 | latex |
 
 ## `rules/latex/theorem-like/basic.json`
 
 | ID | Trigger | Expansion | Context | Mode | Priority | Languages |
 | --- | --- | --- | --- | --- | ---: | --- |
-| `latex-theorem` | `thm` | `\begin{theorem}[$1]<br> $2<br>\end{theorem}$0` | text | completion | 210 | `latex` |
-| `latex-definition` | `def` | `\begin{definition}[$1]<br> $2<br>\end{definition}$0` | text | completion | 210 | `latex` |
-| `latex-example` | `exa` | `\begin{example}[$1]<br> $2<br>\end{example}$0` | text | completion | 200 | `latex` |
-| `latex-lemma` | `lem` | `\begin{lemma}[$1]<br> $2<br>\end{lemma}$0` | text | completion | 200 | `latex` |
-| `latex-corollary` | `cor` | `\begin{corollary}[$1]<br> $2<br>\end{corollary}$0` | text | completion | 200 | `latex` |
-| `latex-proof` | `proof` | `\begin{proof}[$1]<br> $2<br>\end{proof}$0` | text | completion | 200 | `latex` |
+| `latex-theorem` | `thm` | `\begin{theorem}[$1]<br>	$2<br>\end{theorem}$0` | text | completion | 210 | latex |
+| `latex-definition` | `def` | `\begin{definition}[$1]<br>	$2<br>\end{definition}$0` | text | completion | 210 | latex |
+| `latex-example` | `exa` | `\begin{example}[$1]<br>	$2<br>\end{example}$0` | text | completion | 200 | latex |
+| `latex-lemma` | `lem` | `\begin{lemma}[$1]<br>	$2<br>\end{lemma}$0` | text | completion | 200 | latex |
+| `latex-corollary` | `cor` | `\begin{corollary}[$1]<br>	$2<br>\end{corollary}$0` | text | completion | 200 | latex |
+| `latex-proof` | `proof` | `\begin{proof}[$1]<br>	$2<br>\end{proof}$0` | text | completion | 200 | latex |
 
 ## `rules/markdown/wrappers/math.json`
 
 | ID | Trigger | Expansion | Context | Mode | Priority | Languages |
 | --- | --- | --- | --- | --- | ---: | --- |
-| `md-inline-math-dollar` | `im` | `$$1$ $0` | text | completion | 300 | `markdown`, `latex` |
-| `md-display-math-dollar` | `dm` | `$$<br>$1<br>$$<br>$0` | text | completion | 300 | `markdown`, `latex` |
-| `md-inline-math-bracket` | `mk` | `\($1\)$0` | text | completion | 260 | `markdown`, `latex` |
-| `md-display-math-bracket` | `dmk` | `\[<br>$1<br>\]<br>$0` | text | completion | 260 | `markdown`, `latex` |
+| `md-inline-math-dollar` | `im` | `\$ ${1:} \$$0` | text | completion | 300 | markdown, latex |
+| `md-display-math-dollar` | `dm` | `\$\$ ${1:} \$\$$0` | text | completion | 300 | markdown, latex |
+| `md-inline-math-bracket` | `mk` | `\($1\)$0` | text | completion | 260 | markdown, latex |
+| `md-display-math-bracket` | `dmk` | `\[<br>$1<br>\]<br>$0` | text | completion | 260 | markdown, latex |
+
+## `rules/math/analysis/advanced-operator-names.json`
+
+| ID | Trigger | Expansion | Context | Mode | Priority | Languages |
+| --- | --- | --- | --- | --- | ---: | --- |
+| `math-op-argmax` | `argmax` | `\arg\max` | math | completion | 155 | all |
+| `math-op-argmin` | `argmin` | `\arg\min` | math | completion | 155 | all |
+| `math-op-rank` | `rank` | `\operatorname{rank}` | math | completion | 150 | all |
+| `math-op-tr` | `tr` | `\operatorname{tr}` | math | completion | 150 | all |
+| `math-op-diag` | `diag` | `\operatorname{diag}` | math | completion | 150 | all |
+| `math-op-span` | `span` | `\operatorname{span}` | math | completion | 150 | all |
+| `math-op-sgn` | `sgn` | `\operatorname{sgn}` | math | completion | 150 | all |
+| `math-op-Var` | `Var` | `\operatorname{Var}` | math | completion | 150 | all |
+| `math-op-Cov` | `Cov` | `\operatorname{Cov}` | math | completion | 150 | all |
+| `math-op-Pr` | `Pr` | `\operatorname{Pr}` | math | completion | 150 | all |
 
 ## `rules/math/analysis/derivatives.json`
 
@@ -177,6 +194,16 @@ This document lists the built-in rules in file order under `rules/`.
 | `math-op-tan` | `tan` | `\tan` | math | completion | 160 | all |
 | `math-op-tanh` | `tanh` | `\tanh` | math | auto | 161 | all |
 
+## `rules/math/analysis/vector-calculus.json`
+
+| ID | Trigger | Expansion | Context | Mode | Priority | Languages |
+| --- | --- | --- | --- | --- | ---: | --- |
+| `math-grad` | `grad` | `\nabla ${1:f}$0` | math | completion | 152 | all |
+| `math-divg` | `divg` | `\nabla \cdot ${1:\mathbf{F}}$0` | math | completion | 152 | all |
+| `math-curl` | `curl` | `\nabla \times ${1:\mathbf{F}}$0` | math | completion | 152 | all |
+| `math-laplacian` | `lap` | `\Delta ${1:f}$0` | math | completion | 152 | all |
+| `math-plain-laplacian` | `plap` | `\nabla^2 ${1:f}$0` | math | completion | 152 | all |
+
 ## `rules/math/core/auto-scripts.json`
 
 | ID | Trigger | Expansion | Context | Mode | Priority | Languages |
@@ -190,6 +217,16 @@ This document lists the built-in rules in file order under `rules/`.
 | --- | --- | --- | --- | --- | ---: | --- |
 | `math-frac` | `fr` | `\frac{$1}{$2}$0` | math | completion | 220 | all |
 | `math-auto-fraction` | `/((?:\\?[A-Za-z]+\|\d+(?:\.\d+)?)(?:[_^]\{?[\w\d]+\}?)?)//` | `\frac{{bracedmatch:1}}{$1}$0` | math | auto | 250 | all |
+
+## `rules/math/core/paired-delimiters.json`
+
+| ID | Trigger | Expansion | Context | Mode | Priority | Languages |
+| --- | --- | --- | --- | --- | ---: | --- |
+| `math-ceil` | `ceil` | `\left\lceil $1 \right\rceil$0` | math | completion | 195 | all |
+| `math-floor` | `floor` | `\left\lfloor $1 \right\rfloor$0` | math | completion | 195 | all |
+| `math-angle` | `angle` | `\left\langle $1 \right\rangle$0` | math | completion | 195 | all |
+| `math-set` | `set` | `\left\{ $1 \right\}$0` | math | completion | 195 | all |
+| `math-eval` | `eval` | `\left. $1 \right\|_{${2:0}}$0` | math | completion | 195 | all |
 
 ## `rules/math/core/powers.json`
 
@@ -468,24 +505,30 @@ This document lists the built-in rules in file order under `rules/`.
 
 | ID | Trigger | Expansion | Context | Mode | Priority | Languages |
 | --- | --- | --- | --- | --- | ---: | --- |
-| `math-bmatrix-basic` | `bmat` | `\begin{bmatrix}<br> $1<br>\end{bmatrix}$0` | math | completion | 160 | all |
-| `math-dynamic-matrix` | `/(b\|p\|v)mat([1-9])/` | dynamic matrix; rows group 2; env `{"b":"bmatrix","p":"pmatrix","v":"vmatrix","default":"bmatrix"}` | math | completion | 240 | all |
-| `math-dynamic-rect-matrix` | `/(b\|p\|v)mat([1-9])x([1-9])/` | dynamic matrix; rows group 2; cols group 3; env `{"b":"bmatrix","p":"pmatrix","v":"vmatrix","default":"bmatrix"}` | math | completion | 245 | all |
-| `math-dynamic-column-vector` | `/vec([1-9])/` | dynamic column vector; size group 1; env `bmatrix` | math | completion | 235 | all |
-| `math-dynamic-row-vector` | `/vecr([1-9])/` | dynamic row vector; size group 1; env `bmatrix` | math | completion | 235 | all |
+| `math-bmatrix-basic` | `bmat` | `\begin{bmatrix}<br>	$1<br>\end{bmatrix}$0` | math | completion | 160 | all |
+| `math-dynamic-matrix` | `/(b\|p\|v)mat([1-9])/` | `dynamic matrix r:g2` | math | completion | 240 | all |
+| `math-dynamic-rect-matrix` | `/(b\|p\|v)mat([1-9])x([1-9])/` | `dynamic matrix r:g2 c:g3` | math | completion | 245 | all |
+| `math-dynamic-column-vector` | `/vec([1-9])/` | `dynamic column vector size:g1` | math | completion | 235 | all |
+| `math-dynamic-row-vector` | `/vecr([1-9])/` | `dynamic row vector size:g1` | math | completion | 235 | all |
 
 ## `rules/math/structured/alignment.json`
 
 | ID | Trigger | Expansion | Context | Mode | Priority | Languages |
 | --- | --- | --- | --- | --- | ---: | --- |
-| `math-aligned` | `ali` | `\begin{aligned}<br> $1<br>\end{aligned}$0` | math | completion | 180 | all |
-| `math-cases` | `case` | `\begin{cases}<br> $1 & $2 \\<br> $3 & $4<br>\end{cases}$0` | math | completion | 170 | all |
+| `math-aligned` | `ali` | `\begin{aligned}<br>	$1<br>\end{aligned}$0` | math | completion | 180 | all |
+| `math-cases` | `case` | `\begin{cases}<br>	$1 & $2 \\<br>	$3 & $4<br>\end{cases}$0` | math | completion | 170 | all |
 
-## `rules/math/symbols/blackboard.json`
+## `rules/math/symbols/advanced-decorations.json`
 
 | ID | Trigger | Expansion | Context | Mode | Priority | Languages |
 | --- | --- | --- | --- | --- | ---: | --- |
-| `math-real` | `RR` | `\mathbb{R}` | math | auto | 300 | all |
+| `math-widehat` | `what` | `\widehat{$1}$0` | math | completion | 178 | all |
+| `math-widetilde` | `wtilde` | `\widetilde{$1}$0` | math | completion | 178 | all |
+| `math-underline` | `ul` | `\underline{$1}$0` | math | completion | 178 | all |
+| `math-overbrace` | `obr` | `\overbrace{$1}^{${2:}}$0` | math | completion | 178 | all |
+| `math-underbrace` | `ubr` | `\underbrace{$1}_{${2:}}$0` | math | completion | 178 | all |
+| `math-overset` | `os` | `\overset{${1:}}{${2:}}$0` | math | completion | 178 | all |
+| `math-underset` | `us` | `\underset{${1:}}{${2:}}$0` | math | completion | 178 | all |
 
 ## `rules/math/symbols/comparisons.json`
 
@@ -656,27 +699,40 @@ This document lists the built-in rules in file order under `rules/`.
 | ID | Trigger | Expansion | Context | Mode | Priority | Languages |
 | --- | --- | --- | --- | --- | ---: | --- |
 | `math-nabla` | `nabla` | `\nabla` | math | auto | 175 | all |
-| `math-otimes` | `otimes` | `\otimes` | math | auto | 175 | all |
-| `math-oplus` | `oplus` | `\oplus` | math | auto | 175 | all |
-| `math-perp` | `perp` | `\perp` | math | auto | 175 | all |
-| `math-iff` | `iff` | `\Longleftrightarrow` | math | auto | 175 | all |
+| `math-otimes` | `otimes` | `\otimes` | math | completion | 175 | all |
+| `math-oplus` | `oplus` | `\oplus` | math | completion | 175 | all |
+| `math-perp` | `perp` | `\perp` | math | completion | 175 | all |
+| `math-iff` | `iff` | `\Longleftrightarrow` | math | completion | 175 | all |
+
+## `rules/math/symbols/number-sets.json`
+
+| ID | Trigger | Expansion | Context | Mode | Priority | Languages |
+| --- | --- | --- | --- | --- | ---: | --- |
+| `math-real` | `RR` | `\mathbb{R}` | math | auto | 300 | all |
+| `math-natural` | `NN` | `\mathbb{N}` | math | auto | 300 | all |
+| `math-integer` | `ZZ` | `\mathbb{Z}` | math | auto | 300 | all |
+| `math-rational` | `QQ` | `\mathbb{Q}` | math | auto | 300 | all |
+| `math-complex` | `CC` | `\mathbb{C}` | math | auto | 300 | all |
+| `math-quaternion` | `HH` | `\mathbb{H}` | math | auto | 300 | all |
+| `math-probability` | `PP` | `\mathbb{P}` | math | auto | 300 | all |
+| `math-expectation` | `bbE` | `\mathbb{E}` | math | auto | 295 | all |
 
 ## `rules/math/symbols/operators-and-arrows.json`
 
 | ID | Trigger | Expansion | Context | Mode | Priority | Languages |
 | --- | --- | --- | --- | --- | ---: | --- |
-| `math-to` | `->` | `\to` | math | auto | 210 | all |
-| `math-implies` | `=>` | `\implies` | math | auto | 210 | all |
-| `math-mapsto` | `!>` | `\mapsto` | math | auto | 210 | all |
+| `math-to` | `->` | `\to` | math | completion | 210 | all |
+| `math-implies` | `=>` | `\implies` | math | completion | 210 | all |
+| `math-mapsto` | `!>` | `\mapsto` | math | completion | 210 | all |
 | `math-forall` | `AA` | `\forall` | math | auto | 200 | all |
 | `math-exists` | `EE` | `\exists` | math | auto | 200 | all |
 | `math-in` | `inn` | `\in` | math | auto | 190 | all |
 | `math-subseteq` | `sse` | `\subseteq` | math | auto | 190 | all |
-| `math-long-right-arrow-short` | `lra` | `\longrightarrow` | math | auto | 185 | all |
-| `math-long-left-arrow-short` | `lla` | `\longleftarrow` | math | auto | 185 | all |
-| `math-long-left-right-arrow-short` | `llra` | `\longleftrightarrow` | math | auto | 185 | all |
-| `math-Long-right-arrow-short` | `Lra` | `\Longrightarrow` | math | auto | 185 | all |
-| `math-Long-left-arrow-short` | `Lla` | `\Longleftarrow` | math | auto | 185 | all |
-| `math-Long-left-right-arrow-short` | `LLra` | `\Longleftrightarrow` | math | auto | 185 | all |
-| `math-hook-right-arrow-short` | `hra` | `\hookrightarrow` | math | auto | 180 | all |
-| `math-hook-left-arrow-short` | `hla` | `\hookleftarrow` | math | auto | 180 | all |
+| `math-long-right-arrow-short` | `lra` | `\longrightarrow` | math | completion | 185 | all |
+| `math-long-left-arrow-short` | `lla` | `\longleftarrow` | math | completion | 185 | all |
+| `math-long-left-right-arrow-short` | `llra` | `\longleftrightarrow` | math | completion | 185 | all |
+| `math-Long-right-arrow-short` | `Lra` | `\Longrightarrow` | math | completion | 185 | all |
+| `math-Long-left-arrow-short` | `Lla` | `\Longleftarrow` | math | completion | 185 | all |
+| `math-Long-left-right-arrow-short` | `LLra` | `\Longleftrightarrow` | math | completion | 185 | all |
+| `math-hook-right-arrow-short` | `hra` | `\hookrightarrow` | math | completion | 180 | all |
+| `math-hook-left-arrow-short` | `hla` | `\hookleftarrow` | math | completion | 180 | all |

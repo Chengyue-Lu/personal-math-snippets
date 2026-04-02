@@ -5,7 +5,6 @@
       "description": "to",
       "trigger": { "type": "literal", "value": "->" },
       "context": "math",
-      "automatic": true,
       "inWord": true,
       "priority": 210,
       "expansion": { "type": "snippet", "body": "\\to" }
@@ -15,7 +14,6 @@
       "description": "implies",
       "trigger": { "type": "literal", "value": "=>" },
       "context": "math",
-      "automatic": true,
       "inWord": true,
       "priority": 210,
       "expansion": { "type": "snippet", "body": "\\implies" }
@@ -25,7 +23,6 @@
       "description": "mapsto",
       "trigger": { "type": "literal", "value": "!>" },
       "context": "math",
-      "automatic": true,
       "inWord": true,
       "priority": 210,
       "expansion": { "type": "snippet", "body": "\\mapsto" }
@@ -75,7 +72,6 @@
       "description": "longrightarrow",
       "trigger": { "type": "literal", "value": "lra" },
       "context": "math",
-      "automatic": true,
       "inWord": true,
       "priority": 185,
       "expansion": { "type": "snippet", "body": "\\longrightarrow" }
@@ -85,7 +81,6 @@
       "description": "longleftarrow",
       "trigger": { "type": "literal", "value": "lla" },
       "context": "math",
-      "automatic": true,
       "inWord": true,
       "priority": 185,
       "expansion": { "type": "snippet", "body": "\\longleftarrow" }
@@ -95,7 +90,6 @@
       "description": "longleftrightarrow",
       "trigger": { "type": "literal", "value": "llra" },
       "context": "math",
-      "automatic": true,
       "inWord": true,
       "priority": 185,
       "expansion": { "type": "snippet", "body": "\\longleftrightarrow" }
@@ -105,7 +99,6 @@
       "description": "Longrightarrow",
       "trigger": { "type": "literal", "value": "Lra" },
       "context": "math",
-      "automatic": true,
       "inWord": true,
       "priority": 185,
       "expansion": { "type": "snippet", "body": "\\Longrightarrow" }
@@ -115,7 +108,6 @@
       "description": "Longleftarrow",
       "trigger": { "type": "literal", "value": "Lla" },
       "context": "math",
-      "automatic": true,
       "inWord": true,
       "priority": 185,
       "expansion": { "type": "snippet", "body": "\\Longleftarrow" }
@@ -125,7 +117,6 @@
       "description": "Longleftrightarrow",
       "trigger": { "type": "literal", "value": "LLra" },
       "context": "math",
-      "automatic": true,
       "inWord": true,
       "priority": 185,
       "expansion": { "type": "snippet", "body": "\\Longleftrightarrow" }
@@ -135,7 +126,6 @@
       "description": "hookrightarrow",
       "trigger": { "type": "literal", "value": "hra" },
       "context": "math",
-      "automatic": true,
       "inWord": true,
       "priority": 180,
       "expansion": { "type": "snippet", "body": "\\hookrightarrow" }
@@ -145,7 +135,6 @@
       "description": "hookleftarrow",
       "trigger": { "type": "literal", "value": "hla" },
       "context": "math",
-      "automatic": true,
       "inWord": true,
       "priority": 180,
       "expansion": { "type": "snippet", "body": "\\hookleftarrow" }

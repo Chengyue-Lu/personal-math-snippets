@@ -1,0 +1,94 @@
+{
+  "rules": [
+    {
+      "id": "math-op-argmax",
+      "description": "argmax",
+      "trigger": { "type": "literal", "value": "argmax" },
+      "context": "math",
+      "inWord": true,
+      "priority": 155,
+      "expansion": { "type": "snippet", "body": "\\arg\\max" }
+    },
+    {
+      "id": "math-op-argmin",
+      "description": "argmin",
+      "trigger": { "type": "literal", "value": "argmin" },
+      "context": "math",
+      "inWord": true,
+      "priority": 155,
+      "expansion": { "type": "snippet", "body": "\\arg\\min" }
+    },
+    {
+      "id": "math-op-rank",
+      "description": "rank",
+      "trigger": { "type": "literal", "value": "rank" },
+      "context": "math",
+      "inWord": true,
+      "priority": 150,
+      "expansion": { "type": "snippet", "body": "\\operatorname{rank}" }
+    },
+    {
+      "id": "math-op-tr",
+      "description": "tr",
+      "trigger": { "type": "literal", "value": "tr" },
+      "context": "math",
+      "inWord": true,
+      "priority": 150,
+      "expansion": { "type": "snippet", "body": "\\operatorname{tr}" }
+    },
+    {
+      "id": "math-op-diag",
+      "description": "diag",
+      "trigger": { "type": "literal", "value": "diag" },
+      "context": "math",
+      "inWord": true,
+      "priority": 150,
+      "expansion": { "type": "snippet", "body": "\\operatorname{diag}" }
+    },
+    {
+      "id": "math-op-span",
+      "description": "span",
+      "trigger": { "type": "literal", "value": "span" },
+      "context": "math",
+      "inWord": true,
+      "priority": 150,
+      "expansion": { "type": "snippet", "body": "\\operatorname{span}" }
+    },
+    {
+      "id": "math-op-sgn",
+      "description": "sgn",
+      "trigger": { "type": "literal", "value": "sgn" },
+      "context": "math",
+      "inWord": true,
+      "priority": 150,
+      "expansion": { "type": "snippet", "body": "\\operatorname{sgn}" }
+    },
+    {
+      "id": "math-op-Var",
+      "description": "Var",
+      "trigger": { "type": "literal", "value": "Var" },
+      "context": "math",
+      "inWord": true,
+      "priority": 150,
+      "expansion": { "type": "snippet", "body": "\\operatorname{Var}" }
+    },
+    {
+      "id": "math-op-Cov",
+      "description": "Cov",
+      "trigger": { "type": "literal", "value": "Cov" },
+      "context": "math",
+      "inWord": true,
+      "priority": 150,
+      "expansion": { "type": "snippet", "body": "\\operatorname{Cov}" }
+    },
+    {
+      "id": "math-op-Pr",
+      "description": "Pr",
+      "trigger": { "type": "literal", "value": "Pr" },
+      "context": "math",
+      "inWord": true,
+      "priority": 150,
+      "expansion": { "type": "snippet", "body": "\\operatorname{Pr}" }
+    }
+  ]
+}

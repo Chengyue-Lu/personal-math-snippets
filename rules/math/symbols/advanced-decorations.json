@@ -1,0 +1,60 @@
+{
+  "rules": [
+    {
+      "id": "math-widehat",
+      "description": "widehat 模板",
+      "trigger": { "type": "literal", "value": "what" },
+      "context": "math",
+      "priority": 178,
+      "expansion": { "type": "snippet", "body": "\\widehat{$1}$0" }
+    },
+    {
+      "id": "math-widetilde",
+      "description": "widetilde 模板",
+      "trigger": { "type": "literal", "value": "wtilde" },
+      "context": "math",
+      "priority": 178,
+      "expansion": { "type": "snippet", "body": "\\widetilde{$1}$0" }
+    },
+    {
+      "id": "math-underline",
+      "description": "underline 模板",
+      "trigger": { "type": "literal", "value": "ul" },
+      "context": "math",
+      "priority": 178,
+      "expansion": { "type": "snippet", "body": "\\underline{$1}$0" }
+    },
+    {
+      "id": "math-overbrace",
+      "description": "overbrace 模板",
+      "trigger": { "type": "literal", "value": "obr" },
+      "context": "math",
+      "priority": 178,
+      "expansion": { "type": "snippet", "body": "\\overbrace{$1}^{${2:}}$0" }
+    },
+    {
+      "id": "math-underbrace",
+      "description": "underbrace 模板",
+      "trigger": { "type": "literal", "value": "ubr" },
+      "context": "math",
+      "priority": 178,
+      "expansion": { "type": "snippet", "body": "\\underbrace{$1}_{${2:}}$0" }
+    },
+    {
+      "id": "math-overset",
+      "description": "overset 模板",
+      "trigger": { "type": "literal", "value": "os" },
+      "context": "math",
+      "priority": 178,
+      "expansion": { "type": "snippet", "body": "\\overset{${1:}}{${2:}}$0" }
+    },
+    {
+      "id": "math-underset",
+      "description": "underset 模板",
+      "trigger": { "type": "literal", "value": "us" },
+      "context": "math",
+      "priority": 178,
+      "expansion": { "type": "snippet", "body": "\\underset{${1:}}{${2:}}$0" }
+    }
+  ]
+}

@@ -10,20 +10,12 @@ Instead of building a snippet system from scratch, this project consolidates and
 - configurable rule groups that can be disabled or forced into automatic expansion
 - an external rule layout that is easy to inspect and customize
 
-## Install
-
-If you have a `.vsix` package:
-
-1. Run `Extensions: Install from VSIX...` in VS Code.
-2. Select the package.
-3. Reload VS Code after installation.
-
 ## Features
 
 - Supports both automatic expansion and completion-based expansion
 - Restricts math rules to math contexts
 - Supports Markdown math wrappers such as `im`, `dm`, `mk`, and `dmk`
-- Includes symbols, operators, arrows, relations, delimiters, matrices, and theorem-like environments
+- Includes symbols, operators, arrows, relations, delimiters, matrices, theorem-like environments, and probability/linear-algebra notation
 - Lets you disable or promote entire built-in rule groups through settings
 - Lets you open the built-in rule folder and the complete rule reference from the command palette
 
@@ -38,6 +30,11 @@ If you have a `.vsix` package:
 - `tt`: generate `\text{...}`
 - `sum`, `prod`, `int`, `oint`: insert common large-operator templates
 - `lra`, `llra`: expand to long-arrow forms
+- `NN`, `ZZ`, `PP`, `bbE`: expand to common blackboard-bold sets and probability notation
+- `argmax`, `rank`, `tr`, `Var`: offer advanced operator-name expansions
+- `ceil`, `angle`, `eval`: offer paired-delimiter templates
+- `grad`, `divg`, `curl`: offer vector-calculus templates
+- `what`, `wtilde`, `obr`, `ubr`: offer advanced decoration templates
 
 ## Scope
 

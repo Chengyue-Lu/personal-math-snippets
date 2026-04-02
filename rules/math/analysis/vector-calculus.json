@@ -1,0 +1,49 @@
+{
+  "rules": [
+    {
+      "id": "math-grad",
+      "description": "grad",
+      "trigger": { "type": "literal", "value": "grad" },
+      "context": "math",
+      "inWord": true,
+      "priority": 152,
+      "expansion": { "type": "snippet", "body": "\\nabla ${1:f}$0" }
+    },
+    {
+      "id": "math-divg",
+      "description": "divergence",
+      "trigger": { "type": "literal", "value": "divg" },
+      "context": "math",
+      "inWord": true,
+      "priority": 152,
+      "expansion": { "type": "snippet", "body": "\\nabla \\cdot ${1:\\mathbf{F}}$0" }
+    },
+    {
+      "id": "math-curl",
+      "description": "curl",
+      "trigger": { "type": "literal", "value": "curl" },
+      "context": "math",
+      "inWord": true,
+      "priority": 152,
+      "expansion": { "type": "snippet", "body": "\\nabla \\times ${1:\\mathbf{F}}$0" }
+    },
+    {
+      "id": "math-laplacian",
+      "description": "laplacian",
+      "trigger": { "type": "literal", "value": "lap" },
+      "context": "math",
+      "inWord": true,
+      "priority": 152,
+      "expansion": { "type": "snippet", "body": "\\Delta ${1:f}$0" }
+    },
+    {
+      "id": "math-plain-laplacian",
+      "description": "plain laplacian",
+      "trigger": { "type": "literal", "value": "plap" },
+      "context": "math",
+      "inWord": true,
+      "priority": 152,
+      "expansion": { "type": "snippet", "body": "\\nabla^2 ${1:f}$0" }
+    }
+  ]
+}

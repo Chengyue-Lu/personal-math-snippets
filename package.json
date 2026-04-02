@@ -2,7 +2,7 @@
   "name": "personal-math-snippets",
   "displayName": "Personal Math Snippets",
   "description": "Math-aware custom snippets for Markdown and LaTeX, with dynamic matrices, rule groups, and personalizable triggers.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "Nivisomnia",
   "license": "MIT",
   "icon": "images/icon.png",

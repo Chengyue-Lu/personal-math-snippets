@@ -2,7 +2,7 @@
   "rules": [
     {
       "id": "md-inline-math-dollar",
-      "description": "行内数学环境 $...$",
+      "description": "inline math wrapper $...$",
       "trigger": {
         "type": "literal",
         "value": "im"
@@ -15,12 +15,12 @@
       "priority": 300,
       "expansion": {
         "type": "snippet",
-        "body": "$$1$ $0"
+        "body": "\\$ ${1:} \\$$0"
       }
     },
     {
       "id": "md-display-math-dollar",
-      "description": "行间数学环境 $$...$$",
+      "description": "display math wrapper $$...$$",
       "trigger": {
         "type": "literal",
         "value": "dm"
@@ -33,12 +33,12 @@
       "priority": 300,
       "expansion": {
         "type": "snippet",
-        "body": "$$\n$1\n$$\n$0"
+        "body": "\\$\\$ ${1:} \\$\\$$0"
       }
     },
     {
       "id": "md-inline-math-bracket",
-      "description": "行内数学环境 \\(...\\)",
+      "description": "inline math wrapper \\(...\\)",
       "trigger": {
         "type": "literal",
         "value": "mk"
@@ -56,7 +56,7 @@
     },
     {
       "id": "md-display-math-bracket",
-      "description": "行间数学环境 \\[...\\]",
+      "description": "display math wrapper \\[...\\]",
       "trigger": {
         "type": "literal",
         "value": "dmk"

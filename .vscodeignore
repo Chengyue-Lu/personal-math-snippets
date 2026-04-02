@@ -1,11 +1,10 @@
 src/**
 tsconfig.json
 docs/**
-!docs/
 !docs/rule-reference.md
+*.pdf
+**/*.pdf
 .git/**
 .vscode/**
 package-lock.json
 图标.png
-
-rule-reference.pdf

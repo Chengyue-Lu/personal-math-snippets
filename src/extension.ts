@@ -23,6 +23,7 @@ const COMPLETION_TRIGGER_CHARACTERS = [
   ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ',
   ...'0123456789',
   '@',
+  '+',
   '_',
   '-',
   '>',

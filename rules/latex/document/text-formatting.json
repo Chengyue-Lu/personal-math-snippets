@@ -2,13 +2,14 @@
   "rules": [
     {
       "id": "latex-textbf",
-      "description": "粗体文本",
+      "description": "textbf",
       "trigger": {
         "type": "literal",
         "value": "tbf"
       },
-      "context": "text",
+      "context": "any",
       "languages": [
+        "markdown",
         "latex"
       ],
       "priority": 180,
@@ -18,48 +19,15 @@
       }
     },
     {
-      "id": "latex-mathrm",
-      "description": "mathrm",
-      "trigger": {
-        "type": "literal",
-        "value": "rm"
-      },
-      "context": "text",
-      "languages": [
-        "latex"
-      ],
-      "priority": 160,
-      "expansion": {
-        "type": "snippet",
-        "body": "\\mathrm{$1}$0"
-      }
-    },
-    {
-      "id": "latex-boldsymbol",
-      "description": "boldsymbol",
-      "trigger": {
-        "type": "literal",
-        "value": "bos"
-      },
-      "context": "text",
-      "languages": [
-        "latex"
-      ],
-      "priority": 160,
-      "expansion": {
-        "type": "snippet",
-        "body": "\\boldsymbol{$1}$0"
-      }
-    },
-    {
       "id": "latex-quad",
-      "description": "quad 间距",
+      "description": "quad spacing",
       "trigger": {
         "type": "literal",
         "value": "quad"
       },
-      "context": "text",
+      "context": "any",
       "languages": [
+        "markdown",
         "latex"
       ],
       "priority": 150,
@@ -70,13 +38,14 @@
     },
     {
       "id": "latex-qquad",
-      "description": "qquad 间距",
+      "description": "qquad spacing",
       "trigger": {
         "type": "literal",
         "value": "qquad"
       },
-      "context": "text",
+      "context": "any",
       "languages": [
+        "markdown",
         "latex"
       ],
       "priority": 150,

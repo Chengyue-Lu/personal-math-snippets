@@ -1,0 +1,44 @@
+{
+  "rules": [
+    {
+      "id": "math-ceil",
+      "description": "ceil 模板",
+      "trigger": { "type": "literal", "value": "ceil" },
+      "context": "math",
+      "priority": 195,
+      "expansion": { "type": "snippet", "body": "\\left\\lceil $1 \\right\\rceil$0" }
+    },
+    {
+      "id": "math-floor",
+      "description": "floor 模板",
+      "trigger": { "type": "literal", "value": "floor" },
+      "context": "math",
+      "priority": 195,
+      "expansion": { "type": "snippet", "body": "\\left\\lfloor $1 \\right\\rfloor$0" }
+    },
+    {
+      "id": "math-angle",
+      "description": "angle 模板",
+      "trigger": { "type": "literal", "value": "angle" },
+      "context": "math",
+      "priority": 195,
+      "expansion": { "type": "snippet", "body": "\\left\\langle $1 \\right\\rangle$0" }
+    },
+    {
+      "id": "math-set",
+      "description": "set 模板",
+      "trigger": { "type": "literal", "value": "set" },
+      "context": "math",
+      "priority": 195,
+      "expansion": { "type": "snippet", "body": "\\left\\{ $1 \\right\\}$0" }
+    },
+    {
+      "id": "math-eval",
+      "description": "eval 模板",
+      "trigger": { "type": "literal", "value": "eval" },
+      "context": "math",
+      "priority": 195,
+      "expansion": { "type": "snippet", "body": "\\left. $1 \\right|_{${2:0}}$0" }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "rules": [
+    {
+      "id": "math-real",
+      "description": "RR expands to real numbers",
+      "trigger": { "type": "literal", "value": "RR" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 300,
+      "expansion": { "type": "snippet", "body": "\\mathbb{R}" }
+    },
+    {
+      "id": "math-natural",
+      "description": "NN expands to natural numbers",
+      "trigger": { "type": "literal", "value": "NN" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 300,
+      "expansion": { "type": "snippet", "body": "\\mathbb{N}" }
+    },
+    {
+      "id": "math-integer",
+      "description": "ZZ expands to integers",
+      "trigger": { "type": "literal", "value": "ZZ" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 300,
+      "expansion": { "type": "snippet", "body": "\\mathbb{Z}" }
+    },
+    {
+      "id": "math-rational",
+      "description": "QQ expands to rational numbers",
+      "trigger": { "type": "literal", "value": "QQ" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 300,
+      "expansion": { "type": "snippet", "body": "\\mathbb{Q}" }
+    },
+    {
+      "id": "math-complex",
+      "description": "CC expands to complex numbers",
+      "trigger": { "type": "literal", "value": "CC" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 300,
+      "expansion": { "type": "snippet", "body": "\\mathbb{C}" }
+    },
+    {
+      "id": "math-quaternion",
+      "description": "HH expands to quaternions",
+      "trigger": { "type": "literal", "value": "HH" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 300,
+      "expansion": { "type": "snippet", "body": "\\mathbb{H}" }
+    },
+    {
+      "id": "math-probability",
+      "description": "PP expands to probability notation",
+      "trigger": { "type": "literal", "value": "PP" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 300,
+      "expansion": { "type": "snippet", "body": "\\mathbb{P}" }
+    },
+    {
+      "id": "math-expectation",
+      "description": "bbE expands to expectation notation",
+      "trigger": { "type": "literal", "value": "bbE" },
+      "context": "math",
+      "automatic": true,
+      "inWord": true,
+      "priority": 295,
+      "expansion": { "type": "snippet", "body": "\\mathbb{E}" }
+    }
+  ]
+}
